@@ -11,12 +11,11 @@
 """
 
 from hep_olll.nnAdapter import NNAdapter
-onnxFile = "atlas-susy-2019-09.onnx"
+onnxFile = "ONNX/ATLAS-SUSY-2019-09_Onshell_V1_20261105_WWdata.onnx"
 
 adapter = NNAdapter ( onnxFile, session_options = {} )
 
 bkg_yields = adapter.onnxMeta [ "bkg_yields" ]
-import sys, IPython; IPython.embed( colors = "neutral" ); sys.exit()
 
 ret = adapter.predict ( bkg_yields, yields_are_signal_yields = False,
        obs_as_bg = [] )
