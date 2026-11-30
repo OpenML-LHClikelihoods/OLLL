@@ -8,7 +8,7 @@ def read(fname):
 
 setup(
     name = "hep-olll",
-    version = "0.1.1",
+    version = "0.1.2",
     author = "OLLL collaboration",
     author_email="",
     python_requires='>=3.10',
@@ -17,7 +17,6 @@ setup(
     license="GPLv3",
     url="https://github.com/OpenML-LHClikelihoods/",
     packages=["hep_olll" ],
-    # py_modules=["nnAdapter", "nnPreprocessing", "metadataValidator" ],
     long_description=read("README.md"),
     long_description_content_type="text/markdown",
     classifiers=[
