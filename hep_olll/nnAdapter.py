@@ -56,8 +56,20 @@ class NNAdapter:
         self.onnxfilename = onnxfilename
         self.session_options = session_options
         if validate_metadata:
-            from hep_olll.metadataValidator import validateMetaData
-            validateMetaData ( self.mlModel.metadata_props )
+            from hep_olll import olllValidator
+            report = olllValidator.Report(onnxfilename, verbosity="error")
+            data = olllValidator.decode_metadata(
+                self.mlModel.metadata_props, report )
+            olllValidator.validate( data, report, model=self.mlModel,
+                                    verbosity="error" )
+            errors = [ issue for issue in report.as_dict()["issues"]
+                       if issue["severity"] == "ERROR" ]
+            if errors:
+                details = "; ".join(
+                    f"{issue['code']}: {issue['message']}"
+                    for issue in errors )
+                raise ValueError(
+                    "Metadata validation failed: " + details )
         self._parseMetaData ()
         self._getSROrder()
         self._cleanCRs()
