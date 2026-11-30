@@ -17,7 +17,8 @@ statistical precision.
 
 ```python
 from nnAdapter import NNAdapter
-onnxFile = "atlas-susy-2018-04.onnx"
+# currently, download is not automatic
+onnxFile = "ATLAS-SUSY-2018-04_V1_20260910.onnx"
 
 adapter = NNAdapter ( onnxFile, session_options = {} )
 
