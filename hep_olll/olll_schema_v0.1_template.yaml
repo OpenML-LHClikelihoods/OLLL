@@ -11,18 +11,21 @@
 #   - convert top-level numeric and boolean scalars to strings (e.g. "0.25",
 #     "true", "false");
 #   - write each top-level key exactly once.
-# REQUIRED v0.1 ONNX OUTPUT CONVENTION (one output tensor, shape [batch, 8]):
+# REQUIRED v0.1 ONNX OUTPUT CONVENTION (one output tensor)
+# Use [batch, 4] for loss "MSE" and [batch, 8] for any other or missing loss.
+# Read model_parameters.loss first, falling back to run_config.training.loss.
+# If both are present, they must agree.
+# All models return these four values in order:
 #   0: delta_nLL_exp   1: delta_nLL_obs   2: delta_nLLA_exp   3: delta_nLLA_obs
+# Only eight-output models append these uncertainties:
 #   4: sigma_exp       5: sigma_obs       6: sigma_expA       7: sigma_obsA
 # The first four are NN-predicted, PREPROCESSED nLL differences relative
 # to the corresponding *_mu0 reference metadata. Inverse-transform them
 # using the saved nLL preprocessing/standardization, then add *_mu0 to
-# obtain nLL(mu=1). The last four are non-log uncertainty estimates on
+# obtain nLL(mu=1). When present, the last four are non-log uncertainty estimates on
 # those preprocessed differences, in the same order. Propagate them through
 # the inverse transformation (absolute derivative) to obtain nLL errors.
-# y_min/y_max and nLL standardization each describe FOUR likelihood targets,
-# NOT all eight raw outputs. The graph MUST have exactly eight output values,
-# even if model_parameters.loss has another name; a four-output graph is invalid.
+# y_min/y_max and nLL standardization each describe FOUR likelihood targets.
 # Static validation can enforce dimensions and metadata consistency, but cannot
 # prove output ordering or uncertainty parameterization from graph shape alone.
 # All example names and numbers below are illustrative. Replace them with
@@ -45,7 +48,7 @@ model_parameters:                         # O; retain the producer's EXISTING JS
   hidden_layers: [64, 64, 64, 64, 64]
   activation: "GELU"
   out_shape: 4                         # R for this example; four likelihood targets
-  loss: "HETEROSC"                     # Example; eight-output convention is mandatory regardless of loss
+  loss: "HETEROSC"                     # Use "MSE" for four outputs without uncertainties
 training_date: "2026-01-01"              # O; YYYY-MM-DD preferred
 training_duration: "01:42:15"           # O; example duration string; keep producer format
 run_config:                              # O; JSON or YAML accepted; illustrative configuration

@@ -79,7 +79,7 @@ def preprocess_features(
 ) -> tuple[np.ndarray, Optional[np.ndarray], Optional[np.ndarray]]:
     """Apply feature preprocessing using saved mean/std from training.
 
-    :param features_raw: raw input features, shape (batch, n_features)
+    :param features_raw: raw input features, shape (n_features,) or (batch, n_features)
     :param trafos: dict mapping set-name to list of transform strings,
         e.g. ``{"fvs_standardized": ["log_w_negatives", "standardization"]}``
     :param mean: per-feature mean saved at training time (required when
@@ -103,8 +103,13 @@ def preprocess_features(
                     transformed = _get_fn(fn_str)(transformed)
             feature_sets[set_name] = transformed
 
-    scaled = list ( map ( float, feature_sets["fvs_standardized"] ) )
-    # scaled = np.concatenate(list(feature_sets.values()), axis=1) if feature_sets else features_raw
+    if not feature_sets:
+        scaled = features_raw
+    elif features_raw.ndim == 1:
+        # Preserve the adapter's single-event input convention.
+        scaled = feature_sets["fvs_standardized"].tolist()
+    else:
+        scaled = np.concatenate(list(feature_sets.values()), axis=-1)
     return scaled, mean, std
 
 

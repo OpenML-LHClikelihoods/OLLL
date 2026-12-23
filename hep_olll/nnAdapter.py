@@ -25,7 +25,7 @@ class NNAdapter:
     Adapter that wraps around a neural network
     """
     __slots__ = [ "mlModel", "modelType", "onnxMeta", "srOrder", "regressor",
-                  "session_options", "onnxfilename", "crRegions" ]
+                  "session_options", "onnxfilename", "crRegions", "_output_count" ]
 
     def __init__( self, mlModel : Union[bytes,str,onnx.ModelProto,os.PathLike],
                   onnxfilename : None|str = None, session_options : dict = {},
@@ -205,7 +205,9 @@ class NNAdapter:
         remove_channels=[]
         import json
         for em in self.mlModel.metadata_props:
-            if em.key == "channels":
+            if em.key == "model_parameters":
+                data["model_parameters"] = json.loads(em.value)
+            elif em.key == "channels":
                 data["crRegions"] = self._getCRs ( eval ( em.value ) )
             if em.key == "remove_channels":
                 # remove these channels at the end, so that order does not matter
@@ -245,6 +247,8 @@ class NNAdapter:
                 data["bkg_yields"] )
             data["obs_yields"]=self._removeSignalRegions ( remove_channels,
                 data["obs_yields"] )
+        from hep_olll.olllValidator import expected_outputs
+        self._output_count = expected_outputs(data)
         self.onnxMeta = data
 
     def _predictFromScaledYields ( self, scaled_yields : np.array ) -> np.array:
@@ -270,14 +274,15 @@ class NNAdapter:
         """ given the networks predictions, compute the NLLs
 
         :param arr: the neural network output
-        :param add_errors: if true, then add errors also FIXME describe
-        more
+        :param add_errors: include uncertainties when the model predicts them
         :returns: { "nll_exp_0": ..., "nll_exp_1": ...,
                 "nll_obs_0": ..., "nll_obs_1": ...,
                 "nllA_exp_0": ..., "nllA_exp_1": ...,
                 "nllA_obs_0": ..., "nllA_obs_1": ... }
         """
         from hep_olll.nnPreprocessing import postprocess_nLLs
+        if len(arr) != self._output_count:
+            raise ValueError(f"Expected {self._output_count} outputs, got {len(arr)}")
         deltas_prepd = np.array(arr, dtype=np.float64)
         trafos = self.onnxMeta["run_config"]["data"]["nLL_trafos"]
         nll_means = self.onnxMeta["nllMeans"]
@@ -301,7 +306,7 @@ class NNAdapter:
                 "nllA_obs_0": nllA0obs, "nllA_obs_1": nllA1obs }
         if self.onnxMeta["nLL_obs_max"][1] is not None:
             ret["nll_obs_max"] = self.onnxMeta["nLL_obs_max"][1]
-        if add_errors:
+        if add_errors and self._output_count == 8:
             from hep_olll.nnPreprocessing import postprocess_nLLs_errors
             errs = postprocess_nLLs_errors ( deltas_prepd[4:],
                     deltas_prepd[:4],

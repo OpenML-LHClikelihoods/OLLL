@@ -444,6 +444,23 @@ def check_yields(data: Metadata, report: Report) -> int | None:
     return len(base) if base is not None else None
 
 
+def graph_outputs(loss: str | None) -> int:
+    """Return the ONNX output width for a training loss."""
+    return 4 if loss == "MSE" else 8
+
+
+def expected_outputs(data: dict) -> int:
+    """Only explicit MSE models omit the four uncertainty estimates."""
+    params = data.get("model_parameters")
+    config = data.get("run_config")
+    training = config.get("training") if isinstance(config, dict) else None
+    run_loss = training.get("loss") if isinstance(training, dict) else None
+    loss = params.get("loss", run_loss) if isinstance(params, dict) else run_loss
+    if run_loss is not None and loss != run_loss:
+        raise ValueError("model_parameters.loss disagrees with training.loss")
+    return graph_outputs(loss)
+
+
 def check_bounds(
     data: Metadata,
     report: Report,
@@ -477,9 +494,12 @@ def check_bounds(
                 report.warn(
                     "FIXED_BOUND", f"{prefix} dimension {i} has equal bounds"
                 )
-    # OLLL v0.1 has exactly four likelihood targets and eight raw outputs.
-    # The first four are preprocessed nLL differences; the last four are
-    # their preprocessed uncertainties (not log-variances).
+    # Both output formats describe four likelihood targets.
+    try:
+        outputs = expected_outputs(data)
+    except ValueError as exc:
+        report.error("OUTPUT_CONVENTION", str(exc))
+        outputs = 8
     if "y" in dims and dims["y"] != 4:
         report.error(
             "OUTPUT_CONVENTION",
@@ -487,6 +507,8 @@ def check_bounds(
             f"found {dims['y']}",
         )
     params = data.get("model_parameters")
+    if isinstance(params, dict) and params.get("graph_outputs", outputs) != outputs:
+        report.error("OUTPUT_CONVENTION", f"Expected model_parameters.graph_outputs = {outputs}")
     if (
         isinstance(params, dict)
         and "out_shape" in params
@@ -512,7 +534,7 @@ def check_bounds(
                 if kind == "output":
                     report.error(
                         "OUTPUT_CONVENTION",
-                        f"OLLL v0.1 requires exactly one eight-component "
+                        f"OLLL v0.1 requires exactly one {outputs}-component "
                         f"output tensor; found {len(values)}",
                     )
                 else:
@@ -529,14 +551,13 @@ def check_bounds(
                 continue
             last = shape[-1]
             if last.HasField("dim_value") and key in dims:
-                expected = 8 if kind == "output" else dims[key]
+                expected = outputs if kind == "output" else dims[key]
                 if last.dim_value != expected:
                     if kind == "output":
                         message: str = (
                             f"Graph {kind} last dimension "
                             f"{last.dim_value} != expected {expected} "
-                            "(OLLL v0.1: four nLL differences "
-                            "+ four uncertainties)"
+                            "(based on training loss)"
                         )
                     else:
                         message = (
@@ -550,7 +571,7 @@ def check_bounds(
                     report.error(
                         "OUTPUT_CONVENTION",
                         "Graph output last dimension must be statically "
-                        "known to equal 8",
+                        f"known to equal {outputs}",
                     )
                 else:
                     report.warn(
