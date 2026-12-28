@@ -1,0 +1,3653 @@
+[
+  {
+    "original": "ATLAS-SUSY-2018-04_V1_20260910.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [
+      "sig_rel_unc is missing",
+      "no evidence for uncertainty label"
+    ],
+    "proposed": "",
+    "decision": "review",
+    "reason": "unresolved removal or uncertainty label",
+    "analysis": "ATLAS-SUSY-2018-04",
+    "filename_date": "20260910",
+    "filename_uncertainty": "",
+    "variant": "",
+    "target": "",
+    "sha256": "9c784d3a9ad8a9c34e1811b28682a5098973b7ab5c296d8e9e460440bf351463",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          2
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        2,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-09-10",
+    "model_name": "ATLAS-SUSY-2018-04_MuMLP-5x64",
+    "dataset": "1911.06660-leakage-10__cleaned",
+    "sig_rel_unc": "missing",
+    "uncertainty_evidence": {},
+    "uncertainty": "UNKNOWN",
+    "active_bins": {
+      "SR": [
+        "SR1cut_cuts-0",
+        "SR2cut_cuts-0"
+      ],
+      "CR": [],
+      "VR": []
+    },
+    "SR": 2,
+    "removed_SR": [],
+    "CR": 0,
+    "removed_CR": [
+      "QCR1cut_cuts",
+      "QCR2cut_cuts",
+      "WCRcut_cuts"
+    ],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {
+      "QCR1cut_cuts": [
+        "QCR1cut_cuts-0"
+      ],
+      "QCR2cut_cuts": [
+        "QCR2cut_cuts-0"
+      ],
+      "WCRcut_cuts": [
+        "WCRcut_cuts-0"
+      ]
+    },
+    "removal_label": "NoSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "WARN"
+  },
+  {
+    "original": "ATLAS-SUSY-2018-16_EWKinos_V1_20260910_NoSigUnc.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [
+      "sig_rel_unc is missing"
+    ],
+    "proposed": "",
+    "decision": "discarded",
+    "reason": "older filename date than 20261204",
+    "analysis": "ATLAS-SUSY-2018-16",
+    "filename_date": "20260910",
+    "filename_uncertainty": "NoSigUnc",
+    "variant": "",
+    "target": "EWKinos",
+    "sha256": "e1b0bd14eae9979ef5e0a37f4a845f97e58ded55568469e9c76702a222d246ac",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          44
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        44,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-09-10",
+    "model_name": "ATLAS-SUSY-2018-16_EWKinos_MuMLP-5x64",
+    "dataset": "1911.12606-EWKinos-1M-z4-nll400-delta200-obs40cut",
+    "sig_rel_unc": "missing",
+    "uncertainty_evidence": {
+      "filename": "NoSigUnc"
+    },
+    "uncertainty": "NoSigUnc",
+    "active_bins": {
+      "SR": [
+        "SRee_eMLLc_hghmet_cuts-0",
+        "SRee_eMLLc_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLc_lowmet_deltaM_low_cuts-0",
+        "SRee_eMLLd_hghmet_cuts-0",
+        "SRee_eMLLd_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLd_lowmet_deltaM_low_cuts-0",
+        "SRee_eMLLe_hghmet_cuts-0",
+        "SRee_eMLLe_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLe_lowmet_deltaM_low_cuts-0",
+        "SRee_eMLLf_hghmet_cuts-0",
+        "SRee_eMLLf_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLf_lowmet_deltaM_low_cuts-0",
+        "SRee_eMLLg_hghmet_cuts-0",
+        "SRee_eMLLg_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLh_hghmet_cuts-0",
+        "SRee_eMLLh_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLa_hghmet_cuts-0",
+        "SRmm_eMLLa_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLa_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLb_hghmet_cuts-0",
+        "SRmm_eMLLb_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLb_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLc_hghmet_cuts-0",
+        "SRmm_eMLLc_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLc_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLd_hghmet_cuts-0",
+        "SRmm_eMLLd_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLd_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLe_hghmet_cuts-0",
+        "SRmm_eMLLe_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLe_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLf_hghmet_cuts-0",
+        "SRmm_eMLLf_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLf_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLg_hghmet_cuts-0",
+        "SRmm_eMLLg_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLh_hghmet_cuts-0",
+        "SRmm_eMLLh_lowmet_deltaM_high_cuts-0"
+      ],
+      "CR": [
+        "CRVV_MLL_hghmet_cuts-0",
+        "CRVV_MLL_lowmet_cuts-0",
+        "CRtau_MLL_hghmet_cuts-0",
+        "CRtau_MLL_lowmet_cuts-0",
+        "CRtop_MLL_hghmet_cuts-0",
+        "CRtop_MLL_lowmet_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 38,
+    "removed_SR": [
+      "SR_eMLLa_Onelep1track_cuts",
+      "SR_eMLLb_Onelep1track_cuts",
+      "SR_eMLLc_Onelep1track_cuts",
+      "SR_eMLLd_Onelep1track_cuts",
+      "SR_eMLLe_Onelep1track_cuts",
+      "SR_eMLLf_Onelep1track_cuts"
+    ],
+    "CR": 6,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {
+      "SR_eMLLa_Onelep1track_cuts": [
+        "SR_eMLLa_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLb_Onelep1track_cuts": [
+        "SR_eMLLb_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLc_Onelep1track_cuts": [
+        "SR_eMLLc_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLd_Onelep1track_cuts": [
+        "SR_eMLLd_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLe_Onelep1track_cuts": [
+        "SR_eMLLe_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLf_Onelep1track_cuts": [
+        "SR_eMLLf_Onelep1track_cuts-0"
+      ]
+    },
+    "removal_label": "1l1TSRsRemoved",
+    "loss_metadata": [
+      "MAE_TO_HETEROSC",
+      "MAE_TO_HETEROSC",
+      "MAE_TO_HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "WARN"
+  },
+  {
+    "original": "ATLAS-SUSY-2018-16_EWKinos_V1_20261125_WWdata_NoSigUnc.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [
+      "sig_rel_unc is missing"
+    ],
+    "proposed": "",
+    "decision": "discarded",
+    "reason": "older filename date than 20261204",
+    "analysis": "ATLAS-SUSY-2018-16",
+    "filename_date": "20261125",
+    "filename_uncertainty": "NoSigUnc",
+    "variant": "",
+    "target": "EWKinos",
+    "sha256": "f48007a4ad755a9bff8916be783c7a439d4dcfd0c5cc6bdf1e73d4616b1dea9f",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          44
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        44,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-11-25",
+    "model_name": "ATLAS-SUSY-2018-16_EWKinos-WWdata_MuMLP-5x64",
+    "dataset": "1911.12606-EWKinos-nounc-smscan-box-ft",
+    "sig_rel_unc": "missing",
+    "uncertainty_evidence": {
+      "filename": "NoSigUnc",
+      "dataset": "NoSigUnc"
+    },
+    "uncertainty": "NoSigUnc",
+    "active_bins": {
+      "SR": [
+        "SRee_eMLLc_hghmet_cuts-0",
+        "SRee_eMLLc_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLc_lowmet_deltaM_low_cuts-0",
+        "SRee_eMLLd_hghmet_cuts-0",
+        "SRee_eMLLd_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLd_lowmet_deltaM_low_cuts-0",
+        "SRee_eMLLe_hghmet_cuts-0",
+        "SRee_eMLLe_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLe_lowmet_deltaM_low_cuts-0",
+        "SRee_eMLLf_hghmet_cuts-0",
+        "SRee_eMLLf_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLf_lowmet_deltaM_low_cuts-0",
+        "SRee_eMLLg_hghmet_cuts-0",
+        "SRee_eMLLg_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLh_hghmet_cuts-0",
+        "SRee_eMLLh_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLa_hghmet_cuts-0",
+        "SRmm_eMLLa_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLa_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLb_hghmet_cuts-0",
+        "SRmm_eMLLb_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLb_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLc_hghmet_cuts-0",
+        "SRmm_eMLLc_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLc_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLd_hghmet_cuts-0",
+        "SRmm_eMLLd_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLd_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLe_hghmet_cuts-0",
+        "SRmm_eMLLe_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLe_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLf_hghmet_cuts-0",
+        "SRmm_eMLLf_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLf_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLg_hghmet_cuts-0",
+        "SRmm_eMLLg_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLh_hghmet_cuts-0",
+        "SRmm_eMLLh_lowmet_deltaM_high_cuts-0"
+      ],
+      "CR": [
+        "CRVV_MLL_hghmet_cuts-0",
+        "CRVV_MLL_lowmet_cuts-0",
+        "CRtau_MLL_hghmet_cuts-0",
+        "CRtau_MLL_lowmet_cuts-0",
+        "CRtop_MLL_hghmet_cuts-0",
+        "CRtop_MLL_lowmet_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 38,
+    "removed_SR": [
+      "SR_eMLLa_Onelep1track_cuts",
+      "SR_eMLLb_Onelep1track_cuts",
+      "SR_eMLLc_Onelep1track_cuts",
+      "SR_eMLLd_Onelep1track_cuts",
+      "SR_eMLLe_Onelep1track_cuts",
+      "SR_eMLLf_Onelep1track_cuts"
+    ],
+    "CR": 6,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {
+      "SR_eMLLa_Onelep1track_cuts": [
+        "SR_eMLLa_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLb_Onelep1track_cuts": [
+        "SR_eMLLb_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLc_Onelep1track_cuts": [
+        "SR_eMLLc_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLd_Onelep1track_cuts": [
+        "SR_eMLLd_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLe_Onelep1track_cuts": [
+        "SR_eMLLe_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLf_Onelep1track_cuts": [
+        "SR_eMLLf_Onelep1track_cuts-0"
+      ]
+    },
+    "removal_label": "1l1TSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "WARN"
+  },
+  {
+    "original": "ATLAS-SUSY-2018-16_EWKinos_V1_20261204_WWdata_NoSigUnc.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [
+      "training date differs from filename",
+      "sig_rel_unc is missing"
+    ],
+    "proposed": "",
+    "decision": "discarded",
+    "reason": "earlier training date on filename tie",
+    "analysis": "ATLAS-SUSY-2018-16",
+    "filename_date": "20261204",
+    "filename_uncertainty": "NoSigUnc",
+    "variant": "",
+    "target": "EWKinos",
+    "sha256": "7f01a37019b4d1c3b71ba75302b947ee3ba4ac0340740a7d698dfb4f96765e5f",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          44
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        44,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-12-05",
+    "model_name": "ATLAS-SUSY-2018-16_EWKinos-WWdata_MuMLP-5x64",
+    "dataset": "1911.12606-EWKinos-nounc-smscan1204-box-ft",
+    "sig_rel_unc": "missing",
+    "uncertainty_evidence": {
+      "filename": "NoSigUnc",
+      "dataset": "NoSigUnc"
+    },
+    "uncertainty": "NoSigUnc",
+    "active_bins": {
+      "SR": [
+        "SRee_eMLLc_hghmet_cuts-0",
+        "SRee_eMLLc_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLc_lowmet_deltaM_low_cuts-0",
+        "SRee_eMLLd_hghmet_cuts-0",
+        "SRee_eMLLd_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLd_lowmet_deltaM_low_cuts-0",
+        "SRee_eMLLe_hghmet_cuts-0",
+        "SRee_eMLLe_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLe_lowmet_deltaM_low_cuts-0",
+        "SRee_eMLLf_hghmet_cuts-0",
+        "SRee_eMLLf_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLf_lowmet_deltaM_low_cuts-0",
+        "SRee_eMLLg_hghmet_cuts-0",
+        "SRee_eMLLg_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLh_hghmet_cuts-0",
+        "SRee_eMLLh_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLa_hghmet_cuts-0",
+        "SRmm_eMLLa_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLa_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLb_hghmet_cuts-0",
+        "SRmm_eMLLb_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLb_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLc_hghmet_cuts-0",
+        "SRmm_eMLLc_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLc_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLd_hghmet_cuts-0",
+        "SRmm_eMLLd_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLd_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLe_hghmet_cuts-0",
+        "SRmm_eMLLe_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLe_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLf_hghmet_cuts-0",
+        "SRmm_eMLLf_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLf_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLg_hghmet_cuts-0",
+        "SRmm_eMLLg_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLh_hghmet_cuts-0",
+        "SRmm_eMLLh_lowmet_deltaM_high_cuts-0"
+      ],
+      "CR": [
+        "CRVV_MLL_hghmet_cuts-0",
+        "CRVV_MLL_lowmet_cuts-0",
+        "CRtau_MLL_hghmet_cuts-0",
+        "CRtau_MLL_lowmet_cuts-0",
+        "CRtop_MLL_hghmet_cuts-0",
+        "CRtop_MLL_lowmet_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 38,
+    "removed_SR": [
+      "SR_eMLLa_Onelep1track_cuts",
+      "SR_eMLLb_Onelep1track_cuts",
+      "SR_eMLLc_Onelep1track_cuts",
+      "SR_eMLLd_Onelep1track_cuts",
+      "SR_eMLLe_Onelep1track_cuts",
+      "SR_eMLLf_Onelep1track_cuts"
+    ],
+    "CR": 6,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {
+      "SR_eMLLa_Onelep1track_cuts": [
+        "SR_eMLLa_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLb_Onelep1track_cuts": [
+        "SR_eMLLb_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLc_Onelep1track_cuts": [
+        "SR_eMLLc_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLd_Onelep1track_cuts": [
+        "SR_eMLLd_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLe_Onelep1track_cuts": [
+        "SR_eMLLe_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLf_Onelep1track_cuts": [
+        "SR_eMLLf_Onelep1track_cuts-0"
+      ]
+    },
+    "removal_label": "1l1TSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "WARN"
+  },
+  {
+    "original": "ATLAS-SUSY-2018-16_EWKinos_V2_20261015_WithSigUnc.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [],
+    "proposed": "",
+    "decision": "discarded",
+    "reason": "older filename date than 20261106",
+    "analysis": "ATLAS-SUSY-2018-16",
+    "filename_date": "20261015",
+    "filename_uncertainty": "WithSigUnc",
+    "variant": "",
+    "target": "EWKinos",
+    "sha256": "011c7aae83f9442a9d78fcc7b4bf904dd88440fd2b4ae47e8e2ce1c85f3289f5",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          44
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        44,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-10-15",
+    "model_name": "ATLAS-SUSY-2018-16_EWKinos_MuMLP-5x64",
+    "dataset": "1911.12606-EWKinos-merged-big-tuned2-corr-nll300delta100-z5-lc",
+    "sig_rel_unc": 0.22,
+    "uncertainty_evidence": {
+      "sig_rel_unc": "WithSigUnc",
+      "filename": "WithSigUnc"
+    },
+    "uncertainty": "WithSigUnc",
+    "active_bins": {
+      "SR": [
+        "SRee_eMLLc_hghmet_cuts-0",
+        "SRee_eMLLc_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLc_lowmet_deltaM_low_cuts-0",
+        "SRee_eMLLd_hghmet_cuts-0",
+        "SRee_eMLLd_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLd_lowmet_deltaM_low_cuts-0",
+        "SRee_eMLLe_hghmet_cuts-0",
+        "SRee_eMLLe_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLe_lowmet_deltaM_low_cuts-0",
+        "SRee_eMLLf_hghmet_cuts-0",
+        "SRee_eMLLf_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLf_lowmet_deltaM_low_cuts-0",
+        "SRee_eMLLg_hghmet_cuts-0",
+        "SRee_eMLLg_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLh_hghmet_cuts-0",
+        "SRee_eMLLh_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLa_hghmet_cuts-0",
+        "SRmm_eMLLa_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLa_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLb_hghmet_cuts-0",
+        "SRmm_eMLLb_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLb_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLc_hghmet_cuts-0",
+        "SRmm_eMLLc_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLc_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLd_hghmet_cuts-0",
+        "SRmm_eMLLd_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLd_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLe_hghmet_cuts-0",
+        "SRmm_eMLLe_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLe_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLf_hghmet_cuts-0",
+        "SRmm_eMLLf_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLf_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLg_hghmet_cuts-0",
+        "SRmm_eMLLg_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLh_hghmet_cuts-0",
+        "SRmm_eMLLh_lowmet_deltaM_high_cuts-0"
+      ],
+      "CR": [
+        "CRVV_MLL_hghmet_cuts-0",
+        "CRVV_MLL_lowmet_cuts-0",
+        "CRtau_MLL_hghmet_cuts-0",
+        "CRtau_MLL_lowmet_cuts-0",
+        "CRtop_MLL_hghmet_cuts-0",
+        "CRtop_MLL_lowmet_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 38,
+    "removed_SR": [
+      "SR_eMLLa_Onelep1track_cuts",
+      "SR_eMLLb_Onelep1track_cuts",
+      "SR_eMLLc_Onelep1track_cuts",
+      "SR_eMLLd_Onelep1track_cuts",
+      "SR_eMLLe_Onelep1track_cuts",
+      "SR_eMLLf_Onelep1track_cuts"
+    ],
+    "CR": 6,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {
+      "SR_eMLLa_Onelep1track_cuts": [
+        "SR_eMLLa_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLb_Onelep1track_cuts": [
+        "SR_eMLLb_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLc_Onelep1track_cuts": [
+        "SR_eMLLc_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLd_Onelep1track_cuts": [
+        "SR_eMLLd_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLe_Onelep1track_cuts": [
+        "SR_eMLLe_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLf_Onelep1track_cuts": [
+        "SR_eMLLf_Onelep1track_cuts-0"
+      ]
+    },
+    "removal_label": "1l1TSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "PASS"
+  },
+  {
+    "original": "ATLAS-SUSY-2018-16_EWKinos_V2_20261106_WWdata_WithSigUnc.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [],
+    "proposed": "ATLAS-SUSY-2018-16_EWKinos_20261106_msv0.0.1_38SR_6CR_1l1TSRsRemoved_WithSigUnc.onnx",
+    "decision": "selected",
+    "reason": "latest filename date",
+    "analysis": "ATLAS-SUSY-2018-16",
+    "filename_date": "20261106",
+    "filename_uncertainty": "WithSigUnc",
+    "variant": "",
+    "target": "EWKinos",
+    "sha256": "16d48da7a7e64ee9842f12e19b04759c202970f69634fcb17269e938043b54af",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          44
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        44,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-11-06",
+    "model_name": "ATLAS-SUSY-2018-16_EWKinos-WWdata-TChiWZoffScan_MuMLP-5x64",
+    "dataset": "1911.12606-EWKinos-smscan-box-ft",
+    "sig_rel_unc": 0.22,
+    "uncertainty_evidence": {
+      "sig_rel_unc": "WithSigUnc",
+      "filename": "WithSigUnc"
+    },
+    "uncertainty": "WithSigUnc",
+    "active_bins": {
+      "SR": [
+        "SRee_eMLLc_hghmet_cuts-0",
+        "SRee_eMLLc_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLc_lowmet_deltaM_low_cuts-0",
+        "SRee_eMLLd_hghmet_cuts-0",
+        "SRee_eMLLd_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLd_lowmet_deltaM_low_cuts-0",
+        "SRee_eMLLe_hghmet_cuts-0",
+        "SRee_eMLLe_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLe_lowmet_deltaM_low_cuts-0",
+        "SRee_eMLLf_hghmet_cuts-0",
+        "SRee_eMLLf_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLf_lowmet_deltaM_low_cuts-0",
+        "SRee_eMLLg_hghmet_cuts-0",
+        "SRee_eMLLg_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLh_hghmet_cuts-0",
+        "SRee_eMLLh_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLa_hghmet_cuts-0",
+        "SRmm_eMLLa_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLa_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLb_hghmet_cuts-0",
+        "SRmm_eMLLb_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLb_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLc_hghmet_cuts-0",
+        "SRmm_eMLLc_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLc_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLd_hghmet_cuts-0",
+        "SRmm_eMLLd_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLd_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLe_hghmet_cuts-0",
+        "SRmm_eMLLe_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLe_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLf_hghmet_cuts-0",
+        "SRmm_eMLLf_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLf_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLg_hghmet_cuts-0",
+        "SRmm_eMLLg_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLh_hghmet_cuts-0",
+        "SRmm_eMLLh_lowmet_deltaM_high_cuts-0"
+      ],
+      "CR": [
+        "CRVV_MLL_hghmet_cuts-0",
+        "CRVV_MLL_lowmet_cuts-0",
+        "CRtau_MLL_hghmet_cuts-0",
+        "CRtau_MLL_lowmet_cuts-0",
+        "CRtop_MLL_hghmet_cuts-0",
+        "CRtop_MLL_lowmet_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 38,
+    "removed_SR": [
+      "SR_eMLLa_Onelep1track_cuts",
+      "SR_eMLLb_Onelep1track_cuts",
+      "SR_eMLLc_Onelep1track_cuts",
+      "SR_eMLLd_Onelep1track_cuts",
+      "SR_eMLLe_Onelep1track_cuts",
+      "SR_eMLLf_Onelep1track_cuts"
+    ],
+    "CR": 6,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {
+      "SR_eMLLa_Onelep1track_cuts": [
+        "SR_eMLLa_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLb_Onelep1track_cuts": [
+        "SR_eMLLb_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLc_Onelep1track_cuts": [
+        "SR_eMLLc_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLd_Onelep1track_cuts": [
+        "SR_eMLLd_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLe_Onelep1track_cuts": [
+        "SR_eMLLe_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLf_Onelep1track_cuts": [
+        "SR_eMLLf_Onelep1track_cuts-0"
+      ]
+    },
+    "removal_label": "1l1TSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "PASS"
+  },
+  {
+    "original": "ATLAS-SUSY-2018-16_EWKinos_V2_20261204_WWdata_NoSigUnc.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [
+      "training date differs from filename",
+      "sig_rel_unc is null"
+    ],
+    "proposed": "ATLAS-SUSY-2018-16_EWKinos_20261204_msv0.0.1_38SR_6CR_1l1TSRsRemoved_NoSigUnc.onnx",
+    "decision": "selected",
+    "reason": "latest training date on filename tie",
+    "analysis": "ATLAS-SUSY-2018-16",
+    "filename_date": "20261204",
+    "filename_uncertainty": "NoSigUnc",
+    "variant": "",
+    "target": "EWKinos",
+    "sha256": "c4653f7a7a95314b1325c11a7060ac2329e2719685dc1819009ef26879da5e55",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          44
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        44,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-12-21",
+    "model_name": "ATLAS-SUSY-2018-16_EWKinos-WWdata_MuMLP-5x64",
+    "dataset": "1911.12606-EWKinos-nounc-smscan1204-box-ft",
+    "sig_rel_unc": null,
+    "uncertainty_evidence": {
+      "filename": "NoSigUnc",
+      "dataset": "NoSigUnc"
+    },
+    "uncertainty": "NoSigUnc",
+    "active_bins": {
+      "SR": [
+        "SRee_eMLLc_hghmet_cuts-0",
+        "SRee_eMLLc_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLc_lowmet_deltaM_low_cuts-0",
+        "SRee_eMLLd_hghmet_cuts-0",
+        "SRee_eMLLd_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLd_lowmet_deltaM_low_cuts-0",
+        "SRee_eMLLe_hghmet_cuts-0",
+        "SRee_eMLLe_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLe_lowmet_deltaM_low_cuts-0",
+        "SRee_eMLLf_hghmet_cuts-0",
+        "SRee_eMLLf_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLf_lowmet_deltaM_low_cuts-0",
+        "SRee_eMLLg_hghmet_cuts-0",
+        "SRee_eMLLg_lowmet_deltaM_high_cuts-0",
+        "SRee_eMLLh_hghmet_cuts-0",
+        "SRee_eMLLh_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLa_hghmet_cuts-0",
+        "SRmm_eMLLa_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLa_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLb_hghmet_cuts-0",
+        "SRmm_eMLLb_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLb_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLc_hghmet_cuts-0",
+        "SRmm_eMLLc_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLc_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLd_hghmet_cuts-0",
+        "SRmm_eMLLd_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLd_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLe_hghmet_cuts-0",
+        "SRmm_eMLLe_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLe_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLf_hghmet_cuts-0",
+        "SRmm_eMLLf_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLf_lowmet_deltaM_low_cuts-0",
+        "SRmm_eMLLg_hghmet_cuts-0",
+        "SRmm_eMLLg_lowmet_deltaM_high_cuts-0",
+        "SRmm_eMLLh_hghmet_cuts-0",
+        "SRmm_eMLLh_lowmet_deltaM_high_cuts-0"
+      ],
+      "CR": [
+        "CRVV_MLL_hghmet_cuts-0",
+        "CRVV_MLL_lowmet_cuts-0",
+        "CRtau_MLL_hghmet_cuts-0",
+        "CRtau_MLL_lowmet_cuts-0",
+        "CRtop_MLL_hghmet_cuts-0",
+        "CRtop_MLL_lowmet_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 38,
+    "removed_SR": [
+      "SR_eMLLa_Onelep1track_cuts",
+      "SR_eMLLb_Onelep1track_cuts",
+      "SR_eMLLc_Onelep1track_cuts",
+      "SR_eMLLd_Onelep1track_cuts",
+      "SR_eMLLe_Onelep1track_cuts",
+      "SR_eMLLf_Onelep1track_cuts"
+    ],
+    "CR": 6,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {
+      "SR_eMLLa_Onelep1track_cuts": [
+        "SR_eMLLa_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLb_Onelep1track_cuts": [
+        "SR_eMLLb_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLc_Onelep1track_cuts": [
+        "SR_eMLLc_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLd_Onelep1track_cuts": [
+        "SR_eMLLd_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLe_Onelep1track_cuts": [
+        "SR_eMLLe_Onelep1track_cuts-0"
+      ],
+      "SR_eMLLf_Onelep1track_cuts": [
+        "SR_eMLLf_Onelep1track_cuts-0"
+      ]
+    },
+    "removal_label": "1l1TSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "WARN"
+  },
+  {
+    "original": "ATLAS-SUSY-2018-16_Sleptons_V1_20260910_NoSigUnc.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [
+      "sig_rel_unc is missing"
+    ],
+    "proposed": "",
+    "decision": "discarded",
+    "reason": "older filename date than 20261125",
+    "analysis": "ATLAS-SUSY-2018-16",
+    "filename_date": "20260910",
+    "filename_uncertainty": "NoSigUnc",
+    "variant": "",
+    "target": "Sleptons",
+    "sha256": "d93b53058c0eaaa798bd4d6b1e054b3ccc009fe4f3f576dc9465751e30f47a7b",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          38
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        38,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-09-10",
+    "model_name": "ATLAS-SUSY-2018-16_Sleptons_MuMLP-5x64",
+    "dataset": "1911.12606-sleptons-200k-fluct20_",
+    "sig_rel_unc": "missing",
+    "uncertainty_evidence": {
+      "filename": "NoSigUnc"
+    },
+    "uncertainty": "NoSigUnc",
+    "active_bins": {
+      "SR": [
+        "SRee_eMT2a_hghmet_cuts-0",
+        "SRee_eMT2a_lowmet_V2_cuts-0",
+        "SRee_eMT2b_hghmet_cuts-0",
+        "SRee_eMT2b_lowmet_V2_cuts-0",
+        "SRee_eMT2c_hghmet_cuts-0",
+        "SRee_eMT2c_lowmet_V2_cuts-0",
+        "SRee_eMT2d_hghmet_cuts-0",
+        "SRee_eMT2d_lowmet_V2_cuts-0",
+        "SRee_eMT2e_hghmet_cuts-0",
+        "SRee_eMT2e_lowmet_V2_cuts-0",
+        "SRee_eMT2f_hghmet_cuts-0",
+        "SRee_eMT2f_lowmet_V2_cuts-0",
+        "SRee_eMT2g_hghmet_cuts-0",
+        "SRee_eMT2g_lowmet_V2_cuts-0",
+        "SRee_eMT2h_hghmet_cuts-0",
+        "SRee_eMT2h_lowmet_V2_cuts-0",
+        "SRmm_eMT2a_hghmet_cuts-0",
+        "SRmm_eMT2a_lowmet_V2_cuts-0",
+        "SRmm_eMT2b_hghmet_cuts-0",
+        "SRmm_eMT2b_lowmet_V2_cuts-0",
+        "SRmm_eMT2c_hghmet_cuts-0",
+        "SRmm_eMT2c_lowmet_V2_cuts-0",
+        "SRmm_eMT2d_hghmet_cuts-0",
+        "SRmm_eMT2d_lowmet_V2_cuts-0",
+        "SRmm_eMT2e_hghmet_cuts-0",
+        "SRmm_eMT2e_lowmet_V2_cuts-0",
+        "SRmm_eMT2f_hghmet_cuts-0",
+        "SRmm_eMT2f_lowmet_V2_cuts-0",
+        "SRmm_eMT2g_hghmet_cuts-0",
+        "SRmm_eMT2g_lowmet_V2_cuts-0",
+        "SRmm_eMT2h_hghmet_cuts-0",
+        "SRmm_eMT2h_lowmet_V2_cuts-0"
+      ],
+      "CR": [
+        "CRVV_MT2_hghmet_cuts-0",
+        "CRVV_MT2_lowmet_cuts-0",
+        "CRtau_MT2_hghmet_cuts-0",
+        "CRtau_MT2_lowmet_cuts-0",
+        "CRtop_MT2_hghmet_cuts-0",
+        "CRtop_MT2_lowmet_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 32,
+    "removed_SR": [],
+    "CR": 6,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {},
+    "removal_label": "NoSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "WARN"
+  },
+  {
+    "original": "ATLAS-SUSY-2018-16_Sleptons_V1_20261121_lowdelta_NoSigUnc.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [],
+    "proposed": "",
+    "decision": "discarded",
+    "reason": "older filename date than 20261125",
+    "analysis": "ATLAS-SUSY-2018-16",
+    "filename_date": "20261121",
+    "filename_uncertainty": "NoSigUnc",
+    "variant": "",
+    "target": "Sleptons",
+    "sha256": "686effb278889992c0b94d324b6b97c2d84a1285e143cdf4aa7fcaaef64ea3b3",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          38
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        38,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-11-21",
+    "model_name": "ATLAS-SUSY-2018-16_Sleptons_MuMLP-5x64",
+    "dataset": "1911.12606-nounc-sleptons-merged-corr-delta150-plus-lowdelta",
+    "sig_rel_unc": 0.0,
+    "uncertainty_evidence": {
+      "sig_rel_unc": "NoSigUnc",
+      "filename": "NoSigUnc",
+      "dataset": "NoSigUnc"
+    },
+    "uncertainty": "NoSigUnc",
+    "active_bins": {
+      "SR": [
+        "SRee_eMT2a_hghmet_cuts-0",
+        "SRee_eMT2a_lowmet_V2_cuts-0",
+        "SRee_eMT2b_hghmet_cuts-0",
+        "SRee_eMT2b_lowmet_V2_cuts-0",
+        "SRee_eMT2c_hghmet_cuts-0",
+        "SRee_eMT2c_lowmet_V2_cuts-0",
+        "SRee_eMT2d_hghmet_cuts-0",
+        "SRee_eMT2d_lowmet_V2_cuts-0",
+        "SRee_eMT2e_hghmet_cuts-0",
+        "SRee_eMT2e_lowmet_V2_cuts-0",
+        "SRee_eMT2f_hghmet_cuts-0",
+        "SRee_eMT2f_lowmet_V2_cuts-0",
+        "SRee_eMT2g_hghmet_cuts-0",
+        "SRee_eMT2g_lowmet_V2_cuts-0",
+        "SRee_eMT2h_hghmet_cuts-0",
+        "SRee_eMT2h_lowmet_V2_cuts-0",
+        "SRmm_eMT2a_hghmet_cuts-0",
+        "SRmm_eMT2a_lowmet_V2_cuts-0",
+        "SRmm_eMT2b_hghmet_cuts-0",
+        "SRmm_eMT2b_lowmet_V2_cuts-0",
+        "SRmm_eMT2c_hghmet_cuts-0",
+        "SRmm_eMT2c_lowmet_V2_cuts-0",
+        "SRmm_eMT2d_hghmet_cuts-0",
+        "SRmm_eMT2d_lowmet_V2_cuts-0",
+        "SRmm_eMT2e_hghmet_cuts-0",
+        "SRmm_eMT2e_lowmet_V2_cuts-0",
+        "SRmm_eMT2f_hghmet_cuts-0",
+        "SRmm_eMT2f_lowmet_V2_cuts-0",
+        "SRmm_eMT2g_hghmet_cuts-0",
+        "SRmm_eMT2g_lowmet_V2_cuts-0",
+        "SRmm_eMT2h_hghmet_cuts-0",
+        "SRmm_eMT2h_lowmet_V2_cuts-0"
+      ],
+      "CR": [
+        "CRVV_MT2_hghmet_cuts-0",
+        "CRVV_MT2_lowmet_cuts-0",
+        "CRtau_MT2_hghmet_cuts-0",
+        "CRtau_MT2_lowmet_cuts-0",
+        "CRtop_MT2_hghmet_cuts-0",
+        "CRtop_MT2_lowmet_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 32,
+    "removed_SR": [],
+    "CR": 6,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {},
+    "removal_label": "NoSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "PASS"
+  },
+  {
+    "original": "ATLAS-SUSY-2018-16_Sleptons_V1_20261125_lowdelta_WWdata_NoSigUnc.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [],
+    "proposed": "ATLAS-SUSY-2018-16_Sleptons_20261125_msv0.0.1_32SR_6CR_NoSRsRemoved_NoSigUnc.onnx",
+    "decision": "selected",
+    "reason": "latest filename date",
+    "analysis": "ATLAS-SUSY-2018-16",
+    "filename_date": "20261125",
+    "filename_uncertainty": "NoSigUnc",
+    "variant": "",
+    "target": "Sleptons",
+    "sha256": "895d036d5f5fe7e3c2f1a02513e728b7f3a3992079bd386a8ac600d142b41f89",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          38
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        38,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-11-25",
+    "model_name": "ATLAS-SUSY-2018-16_Sleptons-WWdata_MuMLP-5x64",
+    "dataset": "1911.12606-Sleptons-nounc-smscan-box-ft",
+    "sig_rel_unc": 0.0,
+    "uncertainty_evidence": {
+      "sig_rel_unc": "NoSigUnc",
+      "filename": "NoSigUnc",
+      "dataset": "NoSigUnc"
+    },
+    "uncertainty": "NoSigUnc",
+    "active_bins": {
+      "SR": [
+        "SRee_eMT2a_hghmet_cuts-0",
+        "SRee_eMT2a_lowmet_V2_cuts-0",
+        "SRee_eMT2b_hghmet_cuts-0",
+        "SRee_eMT2b_lowmet_V2_cuts-0",
+        "SRee_eMT2c_hghmet_cuts-0",
+        "SRee_eMT2c_lowmet_V2_cuts-0",
+        "SRee_eMT2d_hghmet_cuts-0",
+        "SRee_eMT2d_lowmet_V2_cuts-0",
+        "SRee_eMT2e_hghmet_cuts-0",
+        "SRee_eMT2e_lowmet_V2_cuts-0",
+        "SRee_eMT2f_hghmet_cuts-0",
+        "SRee_eMT2f_lowmet_V2_cuts-0",
+        "SRee_eMT2g_hghmet_cuts-0",
+        "SRee_eMT2g_lowmet_V2_cuts-0",
+        "SRee_eMT2h_hghmet_cuts-0",
+        "SRee_eMT2h_lowmet_V2_cuts-0",
+        "SRmm_eMT2a_hghmet_cuts-0",
+        "SRmm_eMT2a_lowmet_V2_cuts-0",
+        "SRmm_eMT2b_hghmet_cuts-0",
+        "SRmm_eMT2b_lowmet_V2_cuts-0",
+        "SRmm_eMT2c_hghmet_cuts-0",
+        "SRmm_eMT2c_lowmet_V2_cuts-0",
+        "SRmm_eMT2d_hghmet_cuts-0",
+        "SRmm_eMT2d_lowmet_V2_cuts-0",
+        "SRmm_eMT2e_hghmet_cuts-0",
+        "SRmm_eMT2e_lowmet_V2_cuts-0",
+        "SRmm_eMT2f_hghmet_cuts-0",
+        "SRmm_eMT2f_lowmet_V2_cuts-0",
+        "SRmm_eMT2g_hghmet_cuts-0",
+        "SRmm_eMT2g_lowmet_V2_cuts-0",
+        "SRmm_eMT2h_hghmet_cuts-0",
+        "SRmm_eMT2h_lowmet_V2_cuts-0"
+      ],
+      "CR": [
+        "CRVV_MT2_hghmet_cuts-0",
+        "CRVV_MT2_lowmet_cuts-0",
+        "CRtau_MT2_hghmet_cuts-0",
+        "CRtau_MT2_lowmet_cuts-0",
+        "CRtop_MT2_hghmet_cuts-0",
+        "CRtop_MT2_lowmet_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 32,
+    "removed_SR": [],
+    "CR": 6,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {},
+    "removal_label": "NoSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "PASS"
+  },
+  {
+    "original": "ATLAS-SUSY-2018-16_Sleptons_V2_20261015_WithSigUnc.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [],
+    "proposed": "",
+    "decision": "discarded",
+    "reason": "older filename date than 20261106",
+    "analysis": "ATLAS-SUSY-2018-16",
+    "filename_date": "20261015",
+    "filename_uncertainty": "WithSigUnc",
+    "variant": "",
+    "target": "Sleptons",
+    "sha256": "527f45ae571305be9767bfb8249dc82fe25f166843ecebd6cebb17b6a4f92045",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          38
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        38,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-10-15",
+    "model_name": "ATLAS-SUSY-2018-16_Sleptons_MuMLP-5x64",
+    "dataset": "1911.12606-sleptons-merged-big-tuned2-corr-nll300delta150-lc",
+    "sig_rel_unc": 0.22,
+    "uncertainty_evidence": {
+      "sig_rel_unc": "WithSigUnc",
+      "filename": "WithSigUnc"
+    },
+    "uncertainty": "WithSigUnc",
+    "active_bins": {
+      "SR": [
+        "SRee_eMT2a_hghmet_cuts-0",
+        "SRee_eMT2a_lowmet_V2_cuts-0",
+        "SRee_eMT2b_hghmet_cuts-0",
+        "SRee_eMT2b_lowmet_V2_cuts-0",
+        "SRee_eMT2c_hghmet_cuts-0",
+        "SRee_eMT2c_lowmet_V2_cuts-0",
+        "SRee_eMT2d_hghmet_cuts-0",
+        "SRee_eMT2d_lowmet_V2_cuts-0",
+        "SRee_eMT2e_hghmet_cuts-0",
+        "SRee_eMT2e_lowmet_V2_cuts-0",
+        "SRee_eMT2f_hghmet_cuts-0",
+        "SRee_eMT2f_lowmet_V2_cuts-0",
+        "SRee_eMT2g_hghmet_cuts-0",
+        "SRee_eMT2g_lowmet_V2_cuts-0",
+        "SRee_eMT2h_hghmet_cuts-0",
+        "SRee_eMT2h_lowmet_V2_cuts-0",
+        "SRmm_eMT2a_hghmet_cuts-0",
+        "SRmm_eMT2a_lowmet_V2_cuts-0",
+        "SRmm_eMT2b_hghmet_cuts-0",
+        "SRmm_eMT2b_lowmet_V2_cuts-0",
+        "SRmm_eMT2c_hghmet_cuts-0",
+        "SRmm_eMT2c_lowmet_V2_cuts-0",
+        "SRmm_eMT2d_hghmet_cuts-0",
+        "SRmm_eMT2d_lowmet_V2_cuts-0",
+        "SRmm_eMT2e_hghmet_cuts-0",
+        "SRmm_eMT2e_lowmet_V2_cuts-0",
+        "SRmm_eMT2f_hghmet_cuts-0",
+        "SRmm_eMT2f_lowmet_V2_cuts-0",
+        "SRmm_eMT2g_hghmet_cuts-0",
+        "SRmm_eMT2g_lowmet_V2_cuts-0",
+        "SRmm_eMT2h_hghmet_cuts-0",
+        "SRmm_eMT2h_lowmet_V2_cuts-0"
+      ],
+      "CR": [
+        "CRVV_MT2_hghmet_cuts-0",
+        "CRVV_MT2_lowmet_cuts-0",
+        "CRtau_MT2_hghmet_cuts-0",
+        "CRtau_MT2_lowmet_cuts-0",
+        "CRtop_MT2_hghmet_cuts-0",
+        "CRtop_MT2_lowmet_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 32,
+    "removed_SR": [],
+    "CR": 6,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {},
+    "removal_label": "NoSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "PASS"
+  },
+  {
+    "original": "ATLAS-SUSY-2018-16_Sleptons_V2_20261106_WWdata_WithSigUnc.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [],
+    "proposed": "ATLAS-SUSY-2018-16_Sleptons_20261106_msv0.0.1_32SR_6CR_NoSRsRemoved_WithSigUnc.onnx",
+    "decision": "selected",
+    "reason": "latest filename date",
+    "analysis": "ATLAS-SUSY-2018-16",
+    "filename_date": "20261106",
+    "filename_uncertainty": "WithSigUnc",
+    "variant": "",
+    "target": "Sleptons",
+    "sha256": "d6d535fc0525922b7ca0abfb825f78853f4b0097d42653a940a87c4bfc5e40c9",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          38
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        38,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-11-06",
+    "model_name": "ATLAS-SUSY-2018-16_Sleptons-WWdata-SleptonScan_MuMLP-5x64",
+    "dataset": "1911.12606-Sleptons-smscan-box-ft",
+    "sig_rel_unc": 0.22,
+    "uncertainty_evidence": {
+      "sig_rel_unc": "WithSigUnc",
+      "filename": "WithSigUnc"
+    },
+    "uncertainty": "WithSigUnc",
+    "active_bins": {
+      "SR": [
+        "SRee_eMT2a_hghmet_cuts-0",
+        "SRee_eMT2a_lowmet_V2_cuts-0",
+        "SRee_eMT2b_hghmet_cuts-0",
+        "SRee_eMT2b_lowmet_V2_cuts-0",
+        "SRee_eMT2c_hghmet_cuts-0",
+        "SRee_eMT2c_lowmet_V2_cuts-0",
+        "SRee_eMT2d_hghmet_cuts-0",
+        "SRee_eMT2d_lowmet_V2_cuts-0",
+        "SRee_eMT2e_hghmet_cuts-0",
+        "SRee_eMT2e_lowmet_V2_cuts-0",
+        "SRee_eMT2f_hghmet_cuts-0",
+        "SRee_eMT2f_lowmet_V2_cuts-0",
+        "SRee_eMT2g_hghmet_cuts-0",
+        "SRee_eMT2g_lowmet_V2_cuts-0",
+        "SRee_eMT2h_hghmet_cuts-0",
+        "SRee_eMT2h_lowmet_V2_cuts-0",
+        "SRmm_eMT2a_hghmet_cuts-0",
+        "SRmm_eMT2a_lowmet_V2_cuts-0",
+        "SRmm_eMT2b_hghmet_cuts-0",
+        "SRmm_eMT2b_lowmet_V2_cuts-0",
+        "SRmm_eMT2c_hghmet_cuts-0",
+        "SRmm_eMT2c_lowmet_V2_cuts-0",
+        "SRmm_eMT2d_hghmet_cuts-0",
+        "SRmm_eMT2d_lowmet_V2_cuts-0",
+        "SRmm_eMT2e_hghmet_cuts-0",
+        "SRmm_eMT2e_lowmet_V2_cuts-0",
+        "SRmm_eMT2f_hghmet_cuts-0",
+        "SRmm_eMT2f_lowmet_V2_cuts-0",
+        "SRmm_eMT2g_hghmet_cuts-0",
+        "SRmm_eMT2g_lowmet_V2_cuts-0",
+        "SRmm_eMT2h_hghmet_cuts-0",
+        "SRmm_eMT2h_lowmet_V2_cuts-0"
+      ],
+      "CR": [
+        "CRVV_MT2_hghmet_cuts-0",
+        "CRVV_MT2_lowmet_cuts-0",
+        "CRtau_MT2_hghmet_cuts-0",
+        "CRtau_MT2_lowmet_cuts-0",
+        "CRtop_MT2_hghmet_cuts-0",
+        "CRtop_MT2_lowmet_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 32,
+    "removed_SR": [],
+    "CR": 6,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {},
+    "removal_label": "NoSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "PASS"
+  },
+  {
+    "original": "ATLAS-SUSY-2018-32_V1_20260910.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [
+      "sig_rel_unc is missing",
+      "no evidence for uncertainty label"
+    ],
+    "proposed": "",
+    "decision": "review",
+    "reason": "unresolved removal or uncertainty label",
+    "analysis": "ATLAS-SUSY-2018-32",
+    "filename_date": "20260910",
+    "filename_uncertainty": "",
+    "variant": "",
+    "target": "",
+    "sha256": "6ad9dacd14f9d0e93bb3d46c4b8242e788b5a10833c51aeb930eb465ab419559",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          39
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        39,
+        128
+      ],
+      [
+        128,
+        128
+      ],
+      [
+        128,
+        128
+      ],
+      [
+        128,
+        128
+      ],
+      [
+        128,
+        128
+      ],
+      [
+        128,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-09-10",
+    "model_name": "ATLAS-SUSY-2018-32_MuMLP-5x128",
+    "dataset": "1908.08215-400k-fluct20_",
+    "sig_rel_unc": "missing",
+    "uncertainty_evidence": {},
+    "uncertainty": "UNKNOWN",
+    "active_bins": {
+      "SR": [
+        "SRDF_0a_cuts-0",
+        "SRDF_0b_cuts-0",
+        "SRDF_0c_cuts-0",
+        "SRDF_0d_cuts-0",
+        "SRDF_0e_cuts-0",
+        "SRDF_0f_cuts-0",
+        "SRDF_0g_cuts-0",
+        "SRDF_0h_cuts-0",
+        "SRDF_0i_cuts-0",
+        "SRDF_1a_cuts-0",
+        "SRDF_1b_cuts-0",
+        "SRDF_1c_cuts-0",
+        "SRDF_1d_cuts-0",
+        "SRDF_1e_cuts-0",
+        "SRDF_1f_cuts-0",
+        "SRDF_1g_cuts-0",
+        "SRDF_1h_cuts-0",
+        "SRDF_1i_cuts-0",
+        "SRSF_0a_cuts-0",
+        "SRSF_0b_cuts-0",
+        "SRSF_0c_cuts-0",
+        "SRSF_0d_cuts-0",
+        "SRSF_0e_cuts-0",
+        "SRSF_0f_cuts-0",
+        "SRSF_0g_cuts-0",
+        "SRSF_0h_cuts-0",
+        "SRSF_0i_cuts-0",
+        "SRSF_1a_cuts-0",
+        "SRSF_1b_cuts-0",
+        "SRSF_1c_cuts-0",
+        "SRSF_1d_cuts-0",
+        "SRSF_1e_cuts-0",
+        "SRSF_1f_cuts-0",
+        "SRSF_1g_cuts-0",
+        "SRSF_1h_cuts-0",
+        "SRSF_1i_cuts-0"
+      ],
+      "CR": [
+        "CRVZ_cuts-0",
+        "CRWW_cuts-0",
+        "CRtop_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 36,
+    "removed_SR": [],
+    "CR": 3,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {},
+    "removal_label": "NoSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "WARN"
+  },
+  {
+    "original": "ATLAS-SUSY-2019-08_V1_20260911.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [
+      "sig_rel_unc is missing",
+      "no evidence for uncertainty label"
+    ],
+    "proposed": "",
+    "decision": "discarded",
+    "reason": "older filename date than 20261105 (provisional pending uncertainty confirmation)",
+    "analysis": "ATLAS-SUSY-2019-08",
+    "filename_date": "20260911",
+    "filename_uncertainty": "",
+    "variant": "",
+    "target": "",
+    "sha256": "c36b5801af9cc134854dde080f0922291932b3b1e482340cb10f1ad8821786cb",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          14
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        14,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-09-11",
+    "model_name": "ATLAS-SUSY-2019-08_MuMLP-5x64",
+    "dataset": "1909.09226-leakage-10_",
+    "sig_rel_unc": "missing",
+    "uncertainty_evidence": {},
+    "uncertainty": "UNKNOWN",
+    "active_bins": {
+      "SR": [
+        "SRHMEM_mct2-0",
+        "SRHMEM_mct2-1",
+        "SRHMEM_mct2-2",
+        "SRLMEM_mct2-0",
+        "SRLMEM_mct2-1",
+        "SRLMEM_mct2-2",
+        "SRMMEM_mct2-0",
+        "SRMMEM_mct2-1",
+        "SRMMEM_mct2-2"
+      ],
+      "CR": [
+        "STCREM_cuts-0",
+        "TRHMEM_cuts-0",
+        "TRLMEM_cuts-0",
+        "TRMMEM_cuts-0",
+        "WREM_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 9,
+    "removed_SR": [],
+    "CR": 5,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {},
+    "removal_label": "NoSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "WARN"
+  },
+  {
+    "original": "ATLAS-SUSY-2019-08_V1_20261105_WWdata.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [
+      "sig_rel_unc is missing",
+      "no evidence for uncertainty label"
+    ],
+    "proposed": "",
+    "decision": "review",
+    "reason": "unresolved removal or uncertainty label",
+    "analysis": "ATLAS-SUSY-2019-08",
+    "filename_date": "20261105",
+    "filename_uncertainty": "",
+    "variant": "",
+    "target": "",
+    "sha256": "73790cdde406e3ef759621cf794a7d4fdc25320fc14a1cdfe91f11ec008a06e5",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          14
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        14,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-11-05",
+    "model_name": "ATLAS-SUSY-2019-08_WWdata_MuMLP-5x64",
+    "dataset": "1909.09226-TChiWH-smscan-ft",
+    "sig_rel_unc": "missing",
+    "uncertainty_evidence": {},
+    "uncertainty": "UNKNOWN",
+    "active_bins": {
+      "SR": [
+        "SRHMEM_mct2-0",
+        "SRHMEM_mct2-1",
+        "SRHMEM_mct2-2",
+        "SRLMEM_mct2-0",
+        "SRLMEM_mct2-1",
+        "SRLMEM_mct2-2",
+        "SRMMEM_mct2-0",
+        "SRMMEM_mct2-1",
+        "SRMMEM_mct2-2"
+      ],
+      "CR": [
+        "STCREM_cuts-0",
+        "TRHMEM_cuts-0",
+        "TRLMEM_cuts-0",
+        "TRMMEM_cuts-0",
+        "WREM_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 9,
+    "removed_SR": [],
+    "CR": 5,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {},
+    "removal_label": "NoSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "WARN"
+  },
+  {
+    "original": "ATLAS-SUSY-2019-09_Offshell_V1_20260723_WWdata_WinoBinoMinus.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [
+      "sig_rel_unc is null",
+      "no evidence for uncertainty label"
+    ],
+    "proposed": "",
+    "decision": "discarded",
+    "reason": "Offshell requires WinoBinoPlus",
+    "analysis": "ATLAS-SUSY-2019-09",
+    "filename_date": "20260723",
+    "filename_uncertainty": "",
+    "variant": "WinoBinoMinus",
+    "target": "Offshell",
+    "excluded": "Offshell requires WinoBinoPlus",
+    "sha256": "7634b39700cb598ba290946f758980b7aeecaa3aca8d88ae53f532bae3ed8903",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          33
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        33,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-07-23",
+    "model_name": "ATLAS-SUSY-2019-09_Offshell-WWdata_MuMLP-5x64",
+    "dataset": "2106.01676-winobino-minus-tchiwzoff-retrain",
+    "sig_rel_unc": null,
+    "uncertainty_evidence": {},
+    "uncertainty": "UNKNOWN",
+    "active_bins": {
+      "SR": [
+        "SRhigh_0Jb_cuts-0",
+        "SRhigh_0Jc_cuts-0",
+        "SRhigh_0Jd_cuts-0",
+        "SRhigh_0Je_cuts-0",
+        "SRhigh_0Jf1_cuts-0",
+        "SRhigh_0Jf2_cuts-0",
+        "SRhigh_0Jg1_cuts-0",
+        "SRhigh_0Jg2_cuts-0",
+        "SRhigh_nJa_cuts-0",
+        "SRhigh_nJb_cuts-0",
+        "SRhigh_nJc_cuts-0",
+        "SRhigh_nJd_cuts-0",
+        "SRhigh_nJe_cuts-0",
+        "SRhigh_nJf_cuts-0",
+        "SRhigh_nJg_cuts-0",
+        "SRlow_0Jb_cuts-0",
+        "SRlow_0Jc_cuts-0",
+        "SRlow_0Jd_cuts-0",
+        "SRlow_0Je_cuts-0",
+        "SRlow_0Jf1_cuts-0",
+        "SRlow_0Jf2_cuts-0",
+        "SRlow_0Jg1_cuts-0",
+        "SRlow_0Jg2_cuts-0",
+        "SRlow_nJb_cuts-0",
+        "SRlow_nJc_cuts-0",
+        "SRlow_nJd_cuts-0",
+        "SRlow_nJe_cuts-0",
+        "SRlow_nJf1_cuts-0",
+        "SRlow_nJf2_cuts-0",
+        "SRlow_nJg1_cuts-0",
+        "SRlow_nJg2_cuts-0"
+      ],
+      "CR": [
+        "CR_0J_WZ_cuts-0",
+        "CR_nJ_WZ_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 31,
+    "removed_SR": [],
+    "CR": 2,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {},
+    "removal_label": "NoSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "WARN"
+  },
+  {
+    "original": "ATLAS-SUSY-2019-09_Offshell_V1_20260911_Higgsino.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [
+      "sig_rel_unc is missing",
+      "no evidence for uncertainty label"
+    ],
+    "proposed": "",
+    "decision": "discarded",
+    "reason": "Offshell requires WinoBinoPlus",
+    "analysis": "ATLAS-SUSY-2019-09",
+    "filename_date": "20260911",
+    "filename_uncertainty": "",
+    "variant": "Higgsino",
+    "target": "Offshell",
+    "excluded": "Offshell requires WinoBinoPlus",
+    "sha256": "e2d0f65f85e502750ec63795a52d2cc6e256974a05a68481b8d2a2850d14347a",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          33
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        33,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-09-11",
+    "model_name": "ATLAS-SUSY-2019-09_Offshell-Higgsino_MuMLP-5x64",
+    "dataset": "2106.01676-offshell-higgsino-300k-fluct20_",
+    "sig_rel_unc": "missing",
+    "uncertainty_evidence": {},
+    "uncertainty": "UNKNOWN",
+    "active_bins": {
+      "SR": [
+        "SRhigh_0Jb_cuts-0",
+        "SRhigh_0Jc_cuts-0",
+        "SRhigh_0Jd_cuts-0",
+        "SRhigh_0Je_cuts-0",
+        "SRhigh_0Jf1_cuts-0",
+        "SRhigh_0Jf2_cuts-0",
+        "SRhigh_0Jg1_cuts-0",
+        "SRhigh_0Jg2_cuts-0",
+        "SRhigh_nJa_cuts-0",
+        "SRhigh_nJb_cuts-0",
+        "SRhigh_nJc_cuts-0",
+        "SRhigh_nJd_cuts-0",
+        "SRhigh_nJe_cuts-0",
+        "SRhigh_nJf_cuts-0",
+        "SRhigh_nJg_cuts-0",
+        "SRlow_0Jb_cuts-0",
+        "SRlow_0Jc_cuts-0",
+        "SRlow_0Jd_cuts-0",
+        "SRlow_0Je_cuts-0",
+        "SRlow_0Jf1_cuts-0",
+        "SRlow_0Jf2_cuts-0",
+        "SRlow_0Jg1_cuts-0",
+        "SRlow_0Jg2_cuts-0",
+        "SRlow_nJb_cuts-0",
+        "SRlow_nJc_cuts-0",
+        "SRlow_nJd_cuts-0",
+        "SRlow_nJe_cuts-0",
+        "SRlow_nJf1_cuts-0",
+        "SRlow_nJf2_cuts-0",
+        "SRlow_nJg1_cuts-0",
+        "SRlow_nJg2_cuts-0"
+      ],
+      "CR": [
+        "CR_0J_WZ_cuts-0",
+        "CR_nJ_WZ_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 31,
+    "removed_SR": [],
+    "CR": 2,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {},
+    "removal_label": "NoSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "WARN"
+  },
+  {
+    "original": "ATLAS-SUSY-2019-09_Offshell_V1_20260911_WinoBinoMinus.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [
+      "sig_rel_unc is missing",
+      "no evidence for uncertainty label"
+    ],
+    "proposed": "",
+    "decision": "discarded",
+    "reason": "Offshell requires WinoBinoPlus",
+    "analysis": "ATLAS-SUSY-2019-09",
+    "filename_date": "20260911",
+    "filename_uncertainty": "",
+    "variant": "WinoBinoMinus",
+    "target": "Offshell",
+    "excluded": "Offshell requires WinoBinoPlus",
+    "sha256": "d5fda36e01305fc5291f2ad32eefbcad62c288a41f31eec845fbf514f33416f7",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          33
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        33,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-09-11",
+    "model_name": "ATLAS-SUSY-2019-09_Offshell-WinoBino-minus_MuMLP-5x64",
+    "dataset": "2106.01676-offshell-winobino-minus-300k-fluct20_",
+    "sig_rel_unc": "missing",
+    "uncertainty_evidence": {},
+    "uncertainty": "UNKNOWN",
+    "active_bins": {
+      "SR": [
+        "SRhigh_0Jb_cuts-0",
+        "SRhigh_0Jc_cuts-0",
+        "SRhigh_0Jd_cuts-0",
+        "SRhigh_0Je_cuts-0",
+        "SRhigh_0Jf1_cuts-0",
+        "SRhigh_0Jf2_cuts-0",
+        "SRhigh_0Jg1_cuts-0",
+        "SRhigh_0Jg2_cuts-0",
+        "SRhigh_nJa_cuts-0",
+        "SRhigh_nJb_cuts-0",
+        "SRhigh_nJc_cuts-0",
+        "SRhigh_nJd_cuts-0",
+        "SRhigh_nJe_cuts-0",
+        "SRhigh_nJf_cuts-0",
+        "SRhigh_nJg_cuts-0",
+        "SRlow_0Jb_cuts-0",
+        "SRlow_0Jc_cuts-0",
+        "SRlow_0Jd_cuts-0",
+        "SRlow_0Je_cuts-0",
+        "SRlow_0Jf1_cuts-0",
+        "SRlow_0Jf2_cuts-0",
+        "SRlow_0Jg1_cuts-0",
+        "SRlow_0Jg2_cuts-0",
+        "SRlow_nJb_cuts-0",
+        "SRlow_nJc_cuts-0",
+        "SRlow_nJd_cuts-0",
+        "SRlow_nJe_cuts-0",
+        "SRlow_nJf1_cuts-0",
+        "SRlow_nJf2_cuts-0",
+        "SRlow_nJg1_cuts-0",
+        "SRlow_nJg2_cuts-0"
+      ],
+      "CR": [
+        "CR_0J_WZ_cuts-0",
+        "CR_nJ_WZ_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 31,
+    "removed_SR": [],
+    "CR": 2,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {},
+    "removal_label": "NoSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "WARN"
+  },
+  {
+    "original": "ATLAS-SUSY-2019-09_Offshell_V1_20260911_WinoBinoPlus.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [
+      "sig_rel_unc is missing",
+      "no evidence for uncertainty label"
+    ],
+    "proposed": "",
+    "decision": "discarded",
+    "reason": "older filename date than 20261221 (provisional pending uncertainty confirmation)",
+    "analysis": "ATLAS-SUSY-2019-09",
+    "filename_date": "20260911",
+    "filename_uncertainty": "",
+    "variant": "WinoBinoPlus",
+    "target": "Offshell",
+    "sha256": "189ceba2400d73bc74e2d4bf768c18040fc08fb89d391fa060474b93fceba533",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          33
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        33,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-09-11",
+    "model_name": "ATLAS-SUSY-2019-09_Offshell-WinoBino-plus_MuMLP-5x64",
+    "dataset": "2106.01676-offshell-winobino-plus-fluct20_-300k",
+    "sig_rel_unc": "missing",
+    "uncertainty_evidence": {},
+    "uncertainty": "UNKNOWN",
+    "active_bins": {
+      "SR": [
+        "SRhigh_0Jb_cuts-0",
+        "SRhigh_0Jc_cuts-0",
+        "SRhigh_0Jd_cuts-0",
+        "SRhigh_0Je_cuts-0",
+        "SRhigh_0Jf1_cuts-0",
+        "SRhigh_0Jf2_cuts-0",
+        "SRhigh_0Jg1_cuts-0",
+        "SRhigh_0Jg2_cuts-0",
+        "SRhigh_nJa_cuts-0",
+        "SRhigh_nJb_cuts-0",
+        "SRhigh_nJc_cuts-0",
+        "SRhigh_nJd_cuts-0",
+        "SRhigh_nJe_cuts-0",
+        "SRhigh_nJf_cuts-0",
+        "SRhigh_nJg_cuts-0",
+        "SRlow_0Jb_cuts-0",
+        "SRlow_0Jc_cuts-0",
+        "SRlow_0Jd_cuts-0",
+        "SRlow_0Je_cuts-0",
+        "SRlow_0Jf1_cuts-0",
+        "SRlow_0Jf2_cuts-0",
+        "SRlow_0Jg1_cuts-0",
+        "SRlow_0Jg2_cuts-0",
+        "SRlow_nJb_cuts-0",
+        "SRlow_nJc_cuts-0",
+        "SRlow_nJd_cuts-0",
+        "SRlow_nJe_cuts-0",
+        "SRlow_nJf1_cuts-0",
+        "SRlow_nJf2_cuts-0",
+        "SRlow_nJg1_cuts-0",
+        "SRlow_nJg2_cuts-0"
+      ],
+      "CR": [
+        "CR_0J_WZ_cuts-0",
+        "CR_nJ_WZ_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 31,
+    "removed_SR": [],
+    "CR": 2,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {},
+    "removal_label": "NoSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "WARN"
+  },
+  {
+    "original": "ATLAS-SUSY-2019-09_Offshell_V1_20261002_WWdata_Higgsino.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [
+      "sig_rel_unc is null",
+      "no evidence for uncertainty label"
+    ],
+    "proposed": "",
+    "decision": "discarded",
+    "reason": "Offshell requires WinoBinoPlus",
+    "analysis": "ATLAS-SUSY-2019-09",
+    "filename_date": "20261002",
+    "filename_uncertainty": "",
+    "variant": "Higgsino",
+    "target": "Offshell",
+    "excluded": "Offshell requires WinoBinoPlus",
+    "sha256": "acc52598ea38c3a1590172f34df8c53dda6777eb4fe89506812a92ced7d7b693",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          33
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        33,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-10-02",
+    "model_name": "ATLAS-SUSY-2019-09_Offshell-Higgsino-WWdata_MuMLP-5x64",
+    "dataset": "2106.01676-higgsino-tchiwzoff-retrain",
+    "sig_rel_unc": null,
+    "uncertainty_evidence": {},
+    "uncertainty": "UNKNOWN",
+    "active_bins": {
+      "SR": [
+        "SRhigh_0Jb_cuts-0",
+        "SRhigh_0Jc_cuts-0",
+        "SRhigh_0Jd_cuts-0",
+        "SRhigh_0Je_cuts-0",
+        "SRhigh_0Jf1_cuts-0",
+        "SRhigh_0Jf2_cuts-0",
+        "SRhigh_0Jg1_cuts-0",
+        "SRhigh_0Jg2_cuts-0",
+        "SRhigh_nJa_cuts-0",
+        "SRhigh_nJb_cuts-0",
+        "SRhigh_nJc_cuts-0",
+        "SRhigh_nJd_cuts-0",
+        "SRhigh_nJe_cuts-0",
+        "SRhigh_nJf_cuts-0",
+        "SRhigh_nJg_cuts-0",
+        "SRlow_0Jb_cuts-0",
+        "SRlow_0Jc_cuts-0",
+        "SRlow_0Jd_cuts-0",
+        "SRlow_0Je_cuts-0",
+        "SRlow_0Jf1_cuts-0",
+        "SRlow_0Jf2_cuts-0",
+        "SRlow_0Jg1_cuts-0",
+        "SRlow_0Jg2_cuts-0",
+        "SRlow_nJb_cuts-0",
+        "SRlow_nJc_cuts-0",
+        "SRlow_nJd_cuts-0",
+        "SRlow_nJe_cuts-0",
+        "SRlow_nJf1_cuts-0",
+        "SRlow_nJf2_cuts-0",
+        "SRlow_nJg1_cuts-0",
+        "SRlow_nJg2_cuts-0"
+      ],
+      "CR": [
+        "CR_0J_WZ_cuts-0",
+        "CR_nJ_WZ_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 31,
+    "removed_SR": [],
+    "CR": 2,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {},
+    "removal_label": "NoSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "WARN"
+  },
+  {
+    "original": "ATLAS-SUSY-2019-09_Offshell_V1_20261009_WWdata_WinoBinoPlus.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [
+      "sig_rel_unc is null",
+      "no evidence for uncertainty label"
+    ],
+    "proposed": "",
+    "decision": "discarded",
+    "reason": "older filename date than 20261221 (provisional pending uncertainty confirmation)",
+    "analysis": "ATLAS-SUSY-2019-09",
+    "filename_date": "20261009",
+    "filename_uncertainty": "",
+    "variant": "WinoBinoPlus",
+    "target": "Offshell",
+    "sha256": "143dfc3252511a830f3fbdf047a844dc3bd299a2397b32e30ea4bbf552ab6c98",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          33
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        33,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-10-09",
+    "model_name": "ATLAS-SUSY-2019-09_Offshell-WinoBino-plus-WWdata_MuMLP-5x64",
+    "dataset": "2106.01676-winobino-plus-tchiwzoff-retrain",
+    "sig_rel_unc": null,
+    "uncertainty_evidence": {},
+    "uncertainty": "UNKNOWN",
+    "active_bins": {
+      "SR": [
+        "SRhigh_0Jb_cuts-0",
+        "SRhigh_0Jc_cuts-0",
+        "SRhigh_0Jd_cuts-0",
+        "SRhigh_0Je_cuts-0",
+        "SRhigh_0Jf1_cuts-0",
+        "SRhigh_0Jf2_cuts-0",
+        "SRhigh_0Jg1_cuts-0",
+        "SRhigh_0Jg2_cuts-0",
+        "SRhigh_nJa_cuts-0",
+        "SRhigh_nJb_cuts-0",
+        "SRhigh_nJc_cuts-0",
+        "SRhigh_nJd_cuts-0",
+        "SRhigh_nJe_cuts-0",
+        "SRhigh_nJf_cuts-0",
+        "SRhigh_nJg_cuts-0",
+        "SRlow_0Jb_cuts-0",
+        "SRlow_0Jc_cuts-0",
+        "SRlow_0Jd_cuts-0",
+        "SRlow_0Je_cuts-0",
+        "SRlow_0Jf1_cuts-0",
+        "SRlow_0Jf2_cuts-0",
+        "SRlow_0Jg1_cuts-0",
+        "SRlow_0Jg2_cuts-0",
+        "SRlow_nJb_cuts-0",
+        "SRlow_nJc_cuts-0",
+        "SRlow_nJd_cuts-0",
+        "SRlow_nJe_cuts-0",
+        "SRlow_nJf1_cuts-0",
+        "SRlow_nJf2_cuts-0",
+        "SRlow_nJg1_cuts-0",
+        "SRlow_nJg2_cuts-0"
+      ],
+      "CR": [
+        "CR_0J_WZ_cuts-0",
+        "CR_nJ_WZ_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 31,
+    "removed_SR": [],
+    "CR": 2,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {},
+    "removal_label": "NoSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "WARN"
+  },
+  {
+    "original": "ATLAS-SUSY-2019-09_Offshell_V1_20261106_WWdata_Higgsino.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [
+      "sig_rel_unc is null",
+      "no evidence for uncertainty label"
+    ],
+    "proposed": "",
+    "decision": "discarded",
+    "reason": "Offshell requires WinoBinoPlus",
+    "analysis": "ATLAS-SUSY-2019-09",
+    "filename_date": "20261106",
+    "filename_uncertainty": "",
+    "variant": "Higgsino",
+    "target": "Offshell",
+    "excluded": "Offshell requires WinoBinoPlus",
+    "sha256": "bcbe3e68ad1122a86d063c9ad3ebea5589fd90026773415f97c3e9cc1cc094a3",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          33
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        33,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-11-06",
+    "model_name": "ATLAS-SUSY-2019-09_Offshell-Higgsino-WWdata-TChiWZoffScan_MuMLP-5x64",
+    "dataset": "2106.01676-higgsino-TChiWZoff-smscan-ft",
+    "sig_rel_unc": null,
+    "uncertainty_evidence": {},
+    "uncertainty": "UNKNOWN",
+    "active_bins": {
+      "SR": [
+        "SRhigh_0Jb_cuts-0",
+        "SRhigh_0Jc_cuts-0",
+        "SRhigh_0Jd_cuts-0",
+        "SRhigh_0Je_cuts-0",
+        "SRhigh_0Jf1_cuts-0",
+        "SRhigh_0Jf2_cuts-0",
+        "SRhigh_0Jg1_cuts-0",
+        "SRhigh_0Jg2_cuts-0",
+        "SRhigh_nJa_cuts-0",
+        "SRhigh_nJb_cuts-0",
+        "SRhigh_nJc_cuts-0",
+        "SRhigh_nJd_cuts-0",
+        "SRhigh_nJe_cuts-0",
+        "SRhigh_nJf_cuts-0",
+        "SRhigh_nJg_cuts-0",
+        "SRlow_0Jb_cuts-0",
+        "SRlow_0Jc_cuts-0",
+        "SRlow_0Jd_cuts-0",
+        "SRlow_0Je_cuts-0",
+        "SRlow_0Jf1_cuts-0",
+        "SRlow_0Jf2_cuts-0",
+        "SRlow_0Jg1_cuts-0",
+        "SRlow_0Jg2_cuts-0",
+        "SRlow_nJb_cuts-0",
+        "SRlow_nJc_cuts-0",
+        "SRlow_nJd_cuts-0",
+        "SRlow_nJe_cuts-0",
+        "SRlow_nJf1_cuts-0",
+        "SRlow_nJf2_cuts-0",
+        "SRlow_nJg1_cuts-0",
+        "SRlow_nJg2_cuts-0"
+      ],
+      "CR": [
+        "CR_0J_WZ_cuts-0",
+        "CR_nJ_WZ_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 31,
+    "removed_SR": [],
+    "CR": 2,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {},
+    "removal_label": "NoSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "WARN"
+  },
+  {
+    "original": "ATLAS-SUSY-2019-09_Offshell_V1_20261106_WWdata_WinoBinoMinus.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [
+      "sig_rel_unc is null",
+      "no evidence for uncertainty label"
+    ],
+    "proposed": "",
+    "decision": "discarded",
+    "reason": "Offshell requires WinoBinoPlus",
+    "analysis": "ATLAS-SUSY-2019-09",
+    "filename_date": "20261106",
+    "filename_uncertainty": "",
+    "variant": "WinoBinoMinus",
+    "target": "Offshell",
+    "excluded": "Offshell requires WinoBinoPlus",
+    "sha256": "15b5bc1bbd8d4f0d62f90239a63a7e18b79b334f5c7fca77787d80cf2a92eedb",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          33
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        33,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-11-06",
+    "model_name": "ATLAS-SUSY-2019-09_Offshell-WinoBino-minus-WWdata-TChiWZoffScan_MuMLP-5x64",
+    "dataset": "2106.01676-winobino-minus-TChiWZoff-smscan-ft",
+    "sig_rel_unc": null,
+    "uncertainty_evidence": {},
+    "uncertainty": "UNKNOWN",
+    "active_bins": {
+      "SR": [
+        "SRhigh_0Jb_cuts-0",
+        "SRhigh_0Jc_cuts-0",
+        "SRhigh_0Jd_cuts-0",
+        "SRhigh_0Je_cuts-0",
+        "SRhigh_0Jf1_cuts-0",
+        "SRhigh_0Jf2_cuts-0",
+        "SRhigh_0Jg1_cuts-0",
+        "SRhigh_0Jg2_cuts-0",
+        "SRhigh_nJa_cuts-0",
+        "SRhigh_nJb_cuts-0",
+        "SRhigh_nJc_cuts-0",
+        "SRhigh_nJd_cuts-0",
+        "SRhigh_nJe_cuts-0",
+        "SRhigh_nJf_cuts-0",
+        "SRhigh_nJg_cuts-0",
+        "SRlow_0Jb_cuts-0",
+        "SRlow_0Jc_cuts-0",
+        "SRlow_0Jd_cuts-0",
+        "SRlow_0Je_cuts-0",
+        "SRlow_0Jf1_cuts-0",
+        "SRlow_0Jf2_cuts-0",
+        "SRlow_0Jg1_cuts-0",
+        "SRlow_0Jg2_cuts-0",
+        "SRlow_nJb_cuts-0",
+        "SRlow_nJc_cuts-0",
+        "SRlow_nJd_cuts-0",
+        "SRlow_nJe_cuts-0",
+        "SRlow_nJf1_cuts-0",
+        "SRlow_nJf2_cuts-0",
+        "SRlow_nJg1_cuts-0",
+        "SRlow_nJg2_cuts-0"
+      ],
+      "CR": [
+        "CR_0J_WZ_cuts-0",
+        "CR_nJ_WZ_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 31,
+    "removed_SR": [],
+    "CR": 2,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {},
+    "removal_label": "NoSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "WARN"
+  },
+  {
+    "original": "ATLAS-SUSY-2019-09_Offshell_V1_20261106_WWdata_WinoBinoPlus.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [
+      "sig_rel_unc is null",
+      "no evidence for uncertainty label"
+    ],
+    "proposed": "",
+    "decision": "discarded",
+    "reason": "older filename date than 20261221 (provisional pending uncertainty confirmation)",
+    "analysis": "ATLAS-SUSY-2019-09",
+    "filename_date": "20261106",
+    "filename_uncertainty": "",
+    "variant": "WinoBinoPlus",
+    "target": "Offshell",
+    "sha256": "6aedf8d4bb8a9c0e88b534f8390b2800791266d5eb66e23e0c0cb9ff2f28048d",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          33
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        33,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-11-06",
+    "model_name": "ATLAS-SUSY-2019-09_Offshell-WinoBino-plus-WWdata-TChiWZoffScan_MuMLP-5x64",
+    "dataset": "2106.01676-winobino-plus-TChiWZoff-smscan-ft",
+    "sig_rel_unc": null,
+    "uncertainty_evidence": {},
+    "uncertainty": "UNKNOWN",
+    "active_bins": {
+      "SR": [
+        "SRhigh_0Jb_cuts-0",
+        "SRhigh_0Jc_cuts-0",
+        "SRhigh_0Jd_cuts-0",
+        "SRhigh_0Je_cuts-0",
+        "SRhigh_0Jf1_cuts-0",
+        "SRhigh_0Jf2_cuts-0",
+        "SRhigh_0Jg1_cuts-0",
+        "SRhigh_0Jg2_cuts-0",
+        "SRhigh_nJa_cuts-0",
+        "SRhigh_nJb_cuts-0",
+        "SRhigh_nJc_cuts-0",
+        "SRhigh_nJd_cuts-0",
+        "SRhigh_nJe_cuts-0",
+        "SRhigh_nJf_cuts-0",
+        "SRhigh_nJg_cuts-0",
+        "SRlow_0Jb_cuts-0",
+        "SRlow_0Jc_cuts-0",
+        "SRlow_0Jd_cuts-0",
+        "SRlow_0Je_cuts-0",
+        "SRlow_0Jf1_cuts-0",
+        "SRlow_0Jf2_cuts-0",
+        "SRlow_0Jg1_cuts-0",
+        "SRlow_0Jg2_cuts-0",
+        "SRlow_nJb_cuts-0",
+        "SRlow_nJc_cuts-0",
+        "SRlow_nJd_cuts-0",
+        "SRlow_nJe_cuts-0",
+        "SRlow_nJf1_cuts-0",
+        "SRlow_nJf2_cuts-0",
+        "SRlow_nJg1_cuts-0",
+        "SRlow_nJg2_cuts-0"
+      ],
+      "CR": [
+        "CR_0J_WZ_cuts-0",
+        "CR_nJ_WZ_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 31,
+    "removed_SR": [],
+    "CR": 2,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {},
+    "removal_label": "NoSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "WARN"
+  },
+  {
+    "original": "ATLAS-SUSY-2019-09_Offshell_V1_20261221_WWdata_WinoBinoPlus.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [
+      "sig_rel_unc is null",
+      "no evidence for uncertainty label"
+    ],
+    "proposed": "",
+    "decision": "review",
+    "reason": "unresolved removal or uncertainty label",
+    "analysis": "ATLAS-SUSY-2019-09",
+    "filename_date": "20261221",
+    "filename_uncertainty": "",
+    "variant": "WinoBinoPlus",
+    "target": "Offshell",
+    "sha256": "efaa55a976ef1642ab826f0609f5a11399b4216c2e8c5460c274e123b5119fa3",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          33
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        33,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-12-21",
+    "model_name": "ATLAS-SUSY-2019-09_Offshell-WinoBino-plus-WWdata-TChiWZoffScan_MuMLP-5x64",
+    "dataset": "2106.01676-winobino-plus-s40-TChiWZoff-smscan-ft10",
+    "sig_rel_unc": null,
+    "uncertainty_evidence": {},
+    "uncertainty": "UNKNOWN",
+    "active_bins": {
+      "SR": [
+        "SRhigh_0Jb_cuts-0",
+        "SRhigh_0Jc_cuts-0",
+        "SRhigh_0Jd_cuts-0",
+        "SRhigh_0Je_cuts-0",
+        "SRhigh_0Jf1_cuts-0",
+        "SRhigh_0Jf2_cuts-0",
+        "SRhigh_0Jg1_cuts-0",
+        "SRhigh_0Jg2_cuts-0",
+        "SRhigh_nJa_cuts-0",
+        "SRhigh_nJb_cuts-0",
+        "SRhigh_nJc_cuts-0",
+        "SRhigh_nJd_cuts-0",
+        "SRhigh_nJe_cuts-0",
+        "SRhigh_nJf_cuts-0",
+        "SRhigh_nJg_cuts-0",
+        "SRlow_0Jb_cuts-0",
+        "SRlow_0Jc_cuts-0",
+        "SRlow_0Jd_cuts-0",
+        "SRlow_0Je_cuts-0",
+        "SRlow_0Jf1_cuts-0",
+        "SRlow_0Jf2_cuts-0",
+        "SRlow_0Jg1_cuts-0",
+        "SRlow_0Jg2_cuts-0",
+        "SRlow_nJb_cuts-0",
+        "SRlow_nJc_cuts-0",
+        "SRlow_nJd_cuts-0",
+        "SRlow_nJe_cuts-0",
+        "SRlow_nJf1_cuts-0",
+        "SRlow_nJf2_cuts-0",
+        "SRlow_nJg1_cuts-0",
+        "SRlow_nJg2_cuts-0"
+      ],
+      "CR": [
+        "CR_0J_WZ_cuts-0",
+        "CR_nJ_WZ_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 31,
+    "removed_SR": [],
+    "CR": 2,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {},
+    "removal_label": "NoSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "WARN"
+  },
+  {
+    "original": "ATLAS-SUSY-2019-09_Onshell_V1_20260911.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [
+      "sig_rel_unc is missing",
+      "no evidence for uncertainty label"
+    ],
+    "proposed": "",
+    "decision": "discarded",
+    "reason": "older filename date than 20261105 (provisional pending uncertainty confirmation)",
+    "analysis": "ATLAS-SUSY-2019-09",
+    "filename_date": "20260911",
+    "filename_uncertainty": "",
+    "variant": "",
+    "target": "Onshell",
+    "sha256": "6bd6364f9b0faed4c4a9f8f0f993568b7ad0d544c3bbce57429e12a750abd260",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          23
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        23,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-09-11",
+    "model_name": "ATLAS-SUSY-2019-09_Onshell-WinoBino_MuMLP-5x64",
+    "dataset": "2106.01676-onshell-winobino-fluct25_-300k",
+    "sig_rel_unc": "missing",
+    "uncertainty_evidence": {},
+    "uncertainty": "UNKNOWN",
+    "active_bins": {
+      "SR": [
+        "SR1_WZ_cuts-0",
+        "SR2_WZ_cuts-0",
+        "SR3_WZ_cuts-0",
+        "SR4_WZ_cuts-0",
+        "SR5_WZ_cuts-0",
+        "SR6_WZ_cuts-0",
+        "SR7_WZ_cuts-0",
+        "SR8_WZ_cuts-0",
+        "SR9_WZ_cuts-0",
+        "SR10_WZ_cuts-0",
+        "SR11_WZ_cuts-0",
+        "SR12_WZ_cuts-0",
+        "SR13_WZ_cuts-0",
+        "SR14_WZ_cuts-0",
+        "SR15_WZ_cuts-0",
+        "SR16_WZ_cuts-0",
+        "SR17_WZ_cuts-0",
+        "SR18_WZ_cuts-0",
+        "SR19_WZ_cuts-0",
+        "SR20_WZ_cuts-0"
+      ],
+      "CR": [
+        "WZ_CR_0jets_cuts-0",
+        "WZ_CR_LowHT_cuts-0",
+        "WZ_CR_HighHT_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 20,
+    "removed_SR": [],
+    "CR": 3,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {},
+    "removal_label": "NoSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "WARN"
+  },
+  {
+    "original": "ATLAS-SUSY-2019-09_Onshell_V1_20261105_WWdata.onnx",
+    "scheme": "msv0.0.1",
+    "inference": "finite",
+    "checker": "passed",
+    "errors": [],
+    "warnings": [
+      "sig_rel_unc is missing",
+      "no evidence for uncertainty label"
+    ],
+    "proposed": "",
+    "decision": "review",
+    "reason": "unresolved removal or uncertainty label",
+    "analysis": "ATLAS-SUSY-2019-09",
+    "filename_date": "20261105",
+    "filename_uncertainty": "",
+    "variant": "",
+    "target": "Onshell",
+    "sha256": "bbf2ef2d07b8411d58710070600cd23180e6c93de43e641970df2f6fcdccf8d0",
+    "inputs": [
+      {
+        "name": "features",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          23
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "nLLs",
+        "dtype": "FLOAT",
+        "shape": [
+          "batch",
+          8
+        ]
+      }
+    ],
+    "dense_layers": [
+      [
+        23,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        64,
+        8
+      ]
+    ],
+    "metadata_version": "0.1",
+    "training_date": "2026-11-05",
+    "model_name": "ATLAS-SUSY-2019-09_Onshell-WinoBino-WWdata_MuMLP-5x64",
+    "dataset": "2106.01676-onshell-TChiWZ-smscan-ft",
+    "sig_rel_unc": "missing",
+    "uncertainty_evidence": {},
+    "uncertainty": "UNKNOWN",
+    "active_bins": {
+      "SR": [
+        "SR1_WZ_cuts-0",
+        "SR2_WZ_cuts-0",
+        "SR3_WZ_cuts-0",
+        "SR4_WZ_cuts-0",
+        "SR5_WZ_cuts-0",
+        "SR6_WZ_cuts-0",
+        "SR7_WZ_cuts-0",
+        "SR8_WZ_cuts-0",
+        "SR9_WZ_cuts-0",
+        "SR10_WZ_cuts-0",
+        "SR11_WZ_cuts-0",
+        "SR12_WZ_cuts-0",
+        "SR13_WZ_cuts-0",
+        "SR14_WZ_cuts-0",
+        "SR15_WZ_cuts-0",
+        "SR16_WZ_cuts-0",
+        "SR17_WZ_cuts-0",
+        "SR18_WZ_cuts-0",
+        "SR19_WZ_cuts-0",
+        "SR20_WZ_cuts-0"
+      ],
+      "CR": [
+        "WZ_CR_0jets_cuts-0",
+        "WZ_CR_LowHT_cuts-0",
+        "WZ_CR_HighHT_cuts-0"
+      ],
+      "VR": []
+    },
+    "SR": 20,
+    "removed_SR": [],
+    "CR": 3,
+    "removed_CR": [],
+    "VR": 0,
+    "removed_VR": [],
+    "removed_bins": {},
+    "removal_label": "NoSRsRemoved",
+    "loss_metadata": [
+      "HETEROSC",
+      "HETEROSC",
+      "HETEROSC"
+    ],
+    "loss": "Heteroscedastic",
+    "status": "WARN"
+  }
+]

@@ -75,3 +75,15 @@ The NNAdapter can also be installed via
 ```
 pip install hep_olll
 ```
+
+## Shared regression tests
+
+With the OLLL editable installation active, run the suite from either
+repository. It uses synthetic ONNX graphs and requires no training data.
+
+```bash
+python -m unittest discover -s hep_olll.tests -v
+```
+
+The tests live in `OLLL/hep_olll/tests/`. To run only the metadata checks,
+use `python -m unittest hep_olll.tests.test_metadata -v`.

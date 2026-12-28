@@ -1,0 +1,18 @@
+{
+  "ATLAS-SUSY-2018-04_V1_20260910.onnx": "NoSigUnc",
+  "ATLAS-SUSY-2018-32_V1_20260910.onnx": "NoSigUnc",
+  "ATLAS-SUSY-2019-08_V1_20260911.onnx": "NoSigUnc",
+  "ATLAS-SUSY-2019-08_V1_20261105_WWdata.onnx": "NoSigUnc",
+  "ATLAS-SUSY-2019-09_Offshell_V1_20260723_WWdata_WinoBinoMinus.onnx": "NoSigUnc",
+  "ATLAS-SUSY-2019-09_Offshell_V1_20260911_Higgsino.onnx": "NoSigUnc",
+  "ATLAS-SUSY-2019-09_Offshell_V1_20260911_WinoBinoMinus.onnx": "NoSigUnc",
+  "ATLAS-SUSY-2019-09_Offshell_V1_20260911_WinoBinoPlus.onnx": "NoSigUnc",
+  "ATLAS-SUSY-2019-09_Offshell_V1_20261002_WWdata_Higgsino.onnx": "NoSigUnc",
+  "ATLAS-SUSY-2019-09_Offshell_V1_20261009_WWdata_WinoBinoPlus.onnx": "NoSigUnc",
+  "ATLAS-SUSY-2019-09_Offshell_V1_20261106_WWdata_Higgsino.onnx": "NoSigUnc",
+  "ATLAS-SUSY-2019-09_Offshell_V1_20261106_WWdata_WinoBinoMinus.onnx": "NoSigUnc",
+  "ATLAS-SUSY-2019-09_Offshell_V1_20261106_WWdata_WinoBinoPlus.onnx": "NoSigUnc",
+  "ATLAS-SUSY-2019-09_Offshell_V1_20261221_WWdata_WinoBinoPlus.onnx": "NoSigUnc",
+  "ATLAS-SUSY-2019-09_Onshell_V1_20260911.onnx": "NoSigUnc",
+  "ATLAS-SUSY-2019-09_Onshell_V1_20261105_WWdata.onnx": "NoSigUnc"
+}

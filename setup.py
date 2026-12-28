@@ -16,7 +16,8 @@ setup(
     description="Neural network adapter for LHC likelihood interpretation",
     license="GPLv3",
     url="https://github.com/OpenML-LHClikelihoods/",
-    packages=["hep_olll" ],
+    packages=["hep_olll", "hep_olll.tests"],
+    package_data={"hep_olll": ["olll_schema_*_template.json", "olll_schema_*_template.yaml"]},
     long_description=read("README.md"),
     long_description_content_type="text/markdown",
     classifiers=[
