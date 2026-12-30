@@ -87,3 +87,17 @@ python -m unittest discover -s hep_olll.tests -v
 
 The tests live in `OLLL/hep_olll/tests/`. To run only the metadata checks,
 use `python -m unittest hep_olll.tests.test_metadata -v`.
+
+## Validate predictions for the paper models
+
+From the OLLL repository root, pass a directory containing all nine exports
+or the path to one ONNX file.
+
+```bash
+python OLLL_prediction_validation/test_predictions.py --onnx /path/to/models
+python OLLL_prediction_validation/test_predictions.py --onnx /path/to/renamed-stau.onnx --reference ATLAS-SUSY-2018-04_20260910_msv0.0.1_2SR_0CR_NoSRsRemoved_NoSigUnc.json
+```
+
+Each test checks four NLLs for 50 signal yield vectors. See the
+[prediction validation guide](OLLL_prediction_validation/README.md)
+for filename matching, example inputs and numerical tolerances.
