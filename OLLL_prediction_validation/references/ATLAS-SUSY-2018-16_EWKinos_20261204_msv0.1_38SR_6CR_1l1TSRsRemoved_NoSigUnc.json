@@ -1,5 +1,5 @@
 {
-  "model": "ATLAS-SUSY-2018-16_EWKinos_20261204_msv0.0.1_38SR_6CR_1l1TSRsRemoved_NoSigUnc.onnx",
+  "model": "ATLAS-SUSY-2018-16_EWKinos_20261204_msv0.1_38SR_6CR_1l1TSRsRemoved_NoSigUnc.onnx",
   "bins": [
     "CRVV_MLL_hghmet_cuts-0",
     "CRVV_MLL_lowmet_cuts-0",

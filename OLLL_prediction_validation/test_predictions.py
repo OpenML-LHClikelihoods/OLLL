@@ -15,15 +15,15 @@ MODELS = Path(os.environ.get("OLLL_MODEL_DIR", HERE.parent / "ONNX_paper"))
 MODEL_FILE = None
 # Preserve short unittest names and legacy --reference IDs.
 EXPORTS = {
-    "1908.08215": "ATLAS-SUSY-2018-32_20260910_msv0.0.1_36SR_3CR_NoSRsRemoved_NoSigUnc",
-    "1909.09226": "ATLAS-SUSY-2019-08_20261105_msv0.0.1_9SR_5CR_NoSRsRemoved_NoSigUnc",
-    "1911.06660": "ATLAS-SUSY-2018-04_20260910_msv0.0.1_2SR_0CR_NoSRsRemoved_NoSigUnc",
-    "1911.12606-EWKinos-unc22": "ATLAS-SUSY-2018-16_EWKinos_20261106_msv0.0.1_38SR_6CR_1l1TSRsRemoved_WithSigUnc",
-    "1911.12606-EWKinos": "ATLAS-SUSY-2018-16_EWKinos_20261204_msv0.0.1_38SR_6CR_1l1TSRsRemoved_NoSigUnc",
-    "1911.12606-Sleptons-unc22": "ATLAS-SUSY-2018-16_Sleptons_20261106_msv0.0.1_32SR_6CR_NoSRsRemoved_WithSigUnc",
-    "1911.12606-Sleptons": "ATLAS-SUSY-2018-16_Sleptons_20261125_msv0.0.1_32SR_6CR_NoSRsRemoved_NoSigUnc",
-    "2106.01676-Offshell": "ATLAS-SUSY-2019-09_Offshell_20261221_msv0.0.1_31SR_2CR_NoSRsRemoved_NoSigUnc",
-    "2106.01676-Onshell": "ATLAS-SUSY-2019-09_Onshell_20261105_msv0.0.1_20SR_3CR_NoSRsRemoved_NoSigUnc",
+    "1908.08215": "ATLAS-SUSY-2018-32_20260910_msv0.1_36SR_3CR_NoSRsRemoved_NoSigUnc",
+    "1909.09226": "ATLAS-SUSY-2019-08_20261105_msv0.1_9SR_5CR_NoSRsRemoved_NoSigUnc",
+    "1911.06660": "ATLAS-SUSY-2018-04_20260910_msv0.1_2SR_0CR_NoSRsRemoved_NoSigUnc",
+    "1911.12606-EWKinos-unc22": "ATLAS-SUSY-2018-16_EWKinos_20261106_msv0.1_38SR_6CR_1l1TSRsRemoved_WithSigUnc",
+    "1911.12606-EWKinos": "ATLAS-SUSY-2018-16_EWKinos_20261204_msv0.1_38SR_6CR_1l1TSRsRemoved_NoSigUnc",
+    "1911.12606-Sleptons-unc22": "ATLAS-SUSY-2018-16_Sleptons_20261106_msv0.1_32SR_6CR_NoSRsRemoved_WithSigUnc",
+    "1911.12606-Sleptons": "ATLAS-SUSY-2018-16_Sleptons_20261125_msv0.1_32SR_6CR_NoSRsRemoved_NoSigUnc",
+    "2106.01676-Offshell": "ATLAS-SUSY-2019-09_Offshell_20261221_msv0.1_31SR_2CR_NoSRsRemoved_NoSigUnc",
+    "2106.01676-Onshell": "ATLAS-SUSY-2019-09_Onshell_20261105_msv0.1_20SR_3CR_NoSRsRemoved_NoSigUnc",
 }
 BY_STEM = {stem: key for key, stem in EXPORTS.items()}
 KEYS = ("nll_exp_1", "nll_obs_1", "nllA_exp_1", "nllA_obs_1")

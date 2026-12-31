@@ -1,5 +1,5 @@
 {
-  "model": "ATLAS-SUSY-2018-04_20260910_msv0.0.1_2SR_0CR_NoSRsRemoved_NoSigUnc.onnx",
+  "model": "ATLAS-SUSY-2018-04_20260910_msv0.1_2SR_0CR_NoSRsRemoved_NoSigUnc.onnx",
   "bins": [
     "SR1cut_cuts-0",
     "SR2cut_cuts-0"

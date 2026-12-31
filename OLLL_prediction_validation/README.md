@@ -7,8 +7,8 @@ or a single file for one test. Relative paths start at the working directory.
 
 ```bash
 python test_predictions.py --onnx /path/to/models
-python test_predictions.py --onnx /path/to/models/ATLAS-SUSY-2018-04_20260910_msv0.0.1_2SR_0CR_NoSRsRemoved_NoSigUnc.onnx
-python test_predictions.py --onnx /path/to/renamed-stau.onnx --reference ATLAS-SUSY-2018-04_20260910_msv0.0.1_2SR_0CR_NoSRsRemoved_NoSigUnc.json
+python test_predictions.py --onnx /path/to/models/ATLAS-SUSY-2018-04_20260910_msv0.1_2SR_0CR_NoSRsRemoved_NoSigUnc.onnx
+python test_predictions.py --onnx /path/to/renamed-stau.onnx --reference ATLAS-SUSY-2018-04_20260910_msv0.1_2SR_0CR_NoSRsRemoved_NoSigUnc.json
 ```
 
 Each JSON in `references/` has the same base name as its ONNX export.
@@ -30,7 +30,7 @@ from the same directory.
 import json
 from test_predictions import HERE, MODELS, NNAdapter
 
-ref = json.loads((HERE / "references/ATLAS-SUSY-2018-04_20260910_msv0.0.1_2SR_0CR_NoSRsRemoved_NoSigUnc.json").read_text())
+ref = json.loads((HERE / "references/ATLAS-SUSY-2018-04_20260910_msv0.1_2SR_0CR_NoSRsRemoved_NoSigUnc.json").read_text())
 case = ref["cases"][1]
 signals = dict(zip(ref["bins"], case["signal_yields"], strict=True))
 model = NNAdapter(str(MODELS / ref["model"]))

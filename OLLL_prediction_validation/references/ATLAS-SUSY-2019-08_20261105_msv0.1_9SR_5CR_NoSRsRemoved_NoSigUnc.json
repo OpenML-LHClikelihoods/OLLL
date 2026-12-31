@@ -1,5 +1,5 @@
 {
-  "model": "ATLAS-SUSY-2019-08_20261105_msv0.0.1_9SR_5CR_NoSRsRemoved_NoSigUnc.onnx",
+  "model": "ATLAS-SUSY-2019-08_20261105_msv0.1_9SR_5CR_NoSRsRemoved_NoSigUnc.onnx",
   "bins": [
     "SRHMEM_mct2-0",
     "SRHMEM_mct2-1",

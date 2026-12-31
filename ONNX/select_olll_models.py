@@ -26,7 +26,7 @@ try:
 except ImportError:
     ort = None
 
-SCHEME = "msv0.0.1"
+SCHEME = "msv0.1"
 DEST = Path("OLLL_latest_models")
 SIG = {"NoSigUnc", "WithSigUnc"}
 TABLE = ("original proposed analysis target filename_date training_date scheme "

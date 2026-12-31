@@ -1,5 +1,5 @@
 {
-  "model": "ATLAS-SUSY-2019-09_Onshell_20261105_msv0.0.1_20SR_3CR_NoSRsRemoved_NoSigUnc.onnx",
+  "model": "ATLAS-SUSY-2019-09_Onshell_20261105_msv0.1_20SR_3CR_NoSRsRemoved_NoSigUnc.onnx",
   "bins": [
     "SR10_WZ_cuts-0",
     "SR11_WZ_cuts-0",

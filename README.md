@@ -95,7 +95,7 @@ or the path to one ONNX file.
 
 ```bash
 python OLLL_prediction_validation/test_predictions.py --onnx /path/to/models
-python OLLL_prediction_validation/test_predictions.py --onnx /path/to/renamed-stau.onnx --reference ATLAS-SUSY-2018-04_20260910_msv0.0.1_2SR_0CR_NoSRsRemoved_NoSigUnc.json
+python OLLL_prediction_validation/test_predictions.py --onnx /path/to/renamed-stau.onnx --reference ATLAS-SUSY-2018-04_20260910_msv0.1_2SR_0CR_NoSRsRemoved_NoSigUnc.json
 ```
 
 Each test checks four NLLs for 50 signal yield vectors. See the
